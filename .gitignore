@@ -15,3 +15,6 @@ wheels/
 # DuckLake data (rebuilt by the pipeline)
 data/lake.ducklake*
 data/lake/
+
+cctv_images/
+output/
