@@ -35,7 +35,14 @@ def test_run_batch_keeps_going_after_unreadable_frame(tmp_path: Path, monkeypatc
     def fake_analyze(path, *_args, **_kwargs):
         if path == bad:
             raise ValueError("Cannot read image")
-        return None, None, {"detections": [{"class": "car"}], "quality_flags": [], "manual_calibration_present": False, "legal_violation_verdict": None}
+        return None, None, {
+            "detections": [{"class": "car"}],
+            "quality_flags": [],
+            "manual_calibration_present": False,
+            "geometry_status": "missing",
+            "preprocessing": "raw",
+            "legal_violation_verdict": None,
+        }
 
     monkeypatch.setattr(batch_analyze, "analyze", fake_analyze)
     result = batch_analyze.run_batch(source, tmp_path / "out", tmp_path / "model.pt", ["1028"], 2, .2)
