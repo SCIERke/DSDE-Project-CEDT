@@ -97,6 +97,8 @@ test/
 
 ## Not done yet
 
-- Getting the camera images and running a detector (would become `silver.images`).
-- A source of violation labels (hand labels, Traffy as weak labels, or a rule on detections).
-- Model training (`src/ml/` is a placeholder).
+- Calibrating lane boundaries and restricted curb zones for each camera.
+- Creating reviewed violation labels tied to multi-frame evidence.
+- Measuring classifier accuracy; the current vision model only detects vehicle boxes and has no violation labels to train or validate against.
+
+Camera stills are available locally under `100_cameras/cctv_images/`; see [the vision prototype notes](docs/vision_prototype.md) for bounded batch processing and limits.

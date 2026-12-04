@@ -15,3 +15,14 @@ wheels/
 # DuckLake data (rebuilt by the pipeline)
 data/lake.ducklake*
 data/lake/
+
+# Local CCTV dataset and generated vision outputs
+/100_cameras/
+/reports/vision_demo/full_dataset/image_quality_eda.csv
+/reports/vision_demo/full_dataset/detector_contact_sheet.jpg
+/reports/vision_demo/full_dataset/detector_sample/
+/reports/vision_demo/full_dataset/detector_sample_5_per_camera/
+/reports/vision_demo/**/frames/
+/reports/vision_demo/**/*_annotated.jpg
+/reports/vision_demo/**/*contact_sheet.jpg
+/reports/vision_demo/**/output/

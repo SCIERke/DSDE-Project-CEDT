@@ -1,0 +1,31 @@
+{
+  "camera_count": 100,
+  "image_count": 61319,
+  "readable_images": 61319,
+  "unreadable_images": 0,
+  "image_dimensions": {
+    "352x288": 60174,
+    "400x266": 504,
+    "246x205": 33,
+    "348x261": 608
+  },
+  "quality_flag_image_counts": {
+    "blur_or_obstruction_review": 506,
+    "low_contrast_or_glare_review": 516,
+    "low_light_review": 18150,
+    "possible_occlusion_or_shadow_review": 430
+  },
+  "preprocessing": "raw-frame quality cues only; no lossy image rewriting; gamma/CLAHE probe follows on detector sample",
+  "detector_sample_per_camera": 2,
+  "detector_sample": {
+    "selected_frames": 200,
+    "processed_frames": 200,
+    "failed_frames": 0,
+    "vehicles_detected": 471,
+    "quality_flag_frame_counts": {
+      "low_light_review": 91,
+      "possible_occlusion_or_shadow_review": 6
+    },
+    "model": "YOLO11n pretrained on COCO; vehicle detection only"
+  }
+}

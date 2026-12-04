@@ -1,0 +1,6 @@
+# Optional vision PoC dependencies; kept separate from the core data-engineering environment.
+ultralytics>=8.3,<9
+opencv-python>=4.8
+numpy>=1.26
+pillow>=10
+streamlit>=1.49

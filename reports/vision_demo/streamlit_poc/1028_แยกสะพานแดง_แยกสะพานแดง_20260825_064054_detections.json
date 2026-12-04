@@ -1,0 +1,50 @@
+{
+  "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_064054.jpg",
+  "width": 352,
+  "height": 288,
+  "camera_config": null,
+  "model": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/models/yolo11n.pt",
+  "preprocessing": "raw",
+  "quality_flags": [],
+  "manual_calibration_present": true,
+  "geometry_status": "draft_unverified",
+  "geometry_verified": false,
+  "detections": [
+    {
+      "class": "truck",
+      "bbox_xyxy": [
+        204,
+        113,
+        247,
+        152
+      ],
+      "confidence": 0.7091,
+      "road_contact_approx_xy": [
+        225,
+        152
+      ],
+      "review_flags": [
+        "outside_road_roi_check"
+      ]
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        266,
+        184,
+        275,
+        190
+      ],
+      "confidence": 0.202,
+      "road_contact_approx_xy": [
+        270,
+        190
+      ],
+      "review_flags": [
+        "low_detection_confidence_review"
+      ]
+    }
+  ],
+  "legal_violation_verdict": null,
+  "note": "A single frame cannot establish parking/standing duration or prove violation. Restricted-zone overlap is a candidate for human review; zones and lane geometry require per-camera calibration and verified local rules."
+}

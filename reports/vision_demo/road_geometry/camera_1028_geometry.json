@@ -1,0 +1,77 @@
+{
+  "camera_id": "1028",
+  "status": "draft_unverified",
+  "coordinate_note": "Normalized image coordinates [0,1]. Human review required before use for lane or violation decisions.",
+  "road_polygon": [
+    [
+      0.0,
+      0.53
+    ],
+    [
+      0.34,
+      0.51
+    ],
+    [
+      0.53,
+      0.52
+    ],
+    [
+      0.72,
+      0.59
+    ],
+    [
+      1.0,
+      0.67
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "curb_lines": [
+    {
+      "name": "left_road_edge",
+      "points": [
+        [
+          0.0,
+          0.54
+        ],
+        [
+          0.17,
+          0.59
+        ],
+        [
+          0.33,
+          0.64
+        ]
+      ]
+    },
+    {
+      "name": "right_road_edge",
+      "points": [
+        [
+          0.62,
+          0.54
+        ],
+        [
+          0.75,
+          0.63
+        ],
+        [
+          0.86,
+          0.76
+        ],
+        [
+          1.0,
+          0.86
+        ]
+      ]
+    }
+  ],
+  "lane_lines": [],
+  "note": "Intersection/curved approach; lane markings are not consistently visible in this frame."
+}

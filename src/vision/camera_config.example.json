@@ -1,0 +1,11 @@
+{
+  "camera_id": "REPLACE_WITH_CAMERA_ID",
+  "coordinate_note": "All coordinates normalized to image width/height, range [0,1]. Draw polygons/lines on a representative daytime frame and recheck at night/rain.",
+  "road_polygon": [[0.05,0.55],[0.95,0.55],[1.0,1.0],[0.0,1.0]],
+  "lane_lines": [
+    {"name":"lane_boundary_1", "points":[[0.48,0.55],[0.52,1.0]]}
+  ],
+  "restricted_zones": [
+    {"name":"no_parking_red_white_curb", "polygon":[[0.0,0.8],[0.1,0.8],[0.12,1.0],[0.0,1.0]]}
+  ]
+}

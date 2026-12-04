@@ -1,0 +1,29 @@
+[
+  {
+    "camera_id": "1028",
+    "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260831_205556.jpg",
+    "mean_luminance": 106.6,
+    "p10_luminance": 47.0,
+    "raw_vehicle_boxes": 0,
+    "gamma_0.5_vehicle_boxes": 1,
+    "clahe_vehicle_boxes": 0
+  },
+  {
+    "camera_id": "36",
+    "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260831_210049.jpg",
+    "mean_luminance": 88.7,
+    "p10_luminance": 42.0,
+    "raw_vehicle_boxes": 0,
+    "gamma_0.5_vehicle_boxes": 0,
+    "clahe_vehicle_boxes": 0
+  },
+  {
+    "camera_id": "123",
+    "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_210049.jpg",
+    "mean_luminance": 99.8,
+    "p10_luminance": 42.0,
+    "raw_vehicle_boxes": 0,
+    "gamma_0.5_vehicle_boxes": 0,
+    "clahe_vehicle_boxes": 2
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "input_root": "100_cameras/cctv_images",
+  "selection": "sorted image paths, evenly spaced within each requested camera folder",
+  "requested_camera_ids": [
+    "1028",
+    "36",
+    "123"
+  ],
+  "sample_per_camera": 5,
+  "selected_frames": 15,
+  "processed_frames": 15,
+  "failed_frames": 0,
+  "vehicles_detected": 69,
+  "quality_flag_frame_counts": {
+    "low_light_review": 3
+  },
+  "calibration_present": false,
+  "legal_violation_verdict_available": false,
+  "model": "YOLO11n pretrained on COCO; vehicle detection only",
+  "frames": [
+    {
+      "camera_id": "1028",
+      "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_061012.jpg",
+      "status": "ok",
+      "vehicle_count": 2,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "1028",
+      "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260826_164056.jpg",
+      "status": "ok",
+      "vehicle_count": 5,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "1028",
+      "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260828_145554.jpg",
+      "status": "ok",
+      "vehicle_count": 5,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "1028",
+      "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260830_103054.jpg",
+      "status": "ok",
+      "vehicle_count": 1,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "1028",
+      "image": "100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260831_205556.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [
+        "low_light_review"
+      ],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "36",
+      "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260825_060055.jpg",
+      "status": "ok",
+      "vehicle_count": 12,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "36",
+      "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260826_170049.jpg",
+      "status": "ok",
+      "vehicle_count": 18,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "36",
+      "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260828_150049.jpg",
+      "status": "ok",
+      "vehicle_count": 17,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "36",
+      "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260830_103550.jpg",
+      "status": "ok",
+      "vehicle_count": 6,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "36",
+      "image": "100_cameras/cctv_images/36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260831_210049.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [
+        "low_light_review"
+      ],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260825_061005.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260826_164549.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260828_150549.jpg",
+      "status": "ok",
+      "vehicle_count": 1,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260830_103550.jpg",
+      "status": "ok",
+      "vehicle_count": 2,
+      "quality_flags": [],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_210049.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [
+        "low_light_review"
+      ],
+      "calibration_present": false,
+      "legal_violation_verdict": null
+    }
+  ]
+}

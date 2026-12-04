@@ -1,0 +1,97 @@
+{
+  "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_062100.jpg",
+  "width": 352,
+  "height": 288,
+  "camera_config": null,
+  "model": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/models/yolo11n.pt",
+  "preprocessing": "raw",
+  "quality_flags": [],
+  "manual_calibration_present": true,
+  "geometry_status": "draft_unverified",
+  "geometry_verified": false,
+  "detections": [
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        232,
+        165,
+        352,
+        256
+      ],
+      "confidence": 0.9226,
+      "road_contact_approx_xy": [
+        292,
+        256
+      ],
+      "review_flags": []
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        0,
+        157,
+        19,
+        193
+      ],
+      "confidence": 0.6024,
+      "road_contact_approx_xy": [
+        9,
+        193
+      ],
+      "review_flags": []
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        194,
+        130,
+        223,
+        157
+      ],
+      "confidence": 0.4616,
+      "road_contact_approx_xy": [
+        208,
+        157
+      ],
+      "review_flags": []
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        266,
+        132,
+        277,
+        138
+      ],
+      "confidence": 0.2809,
+      "road_contact_approx_xy": [
+        271,
+        138
+      ],
+      "review_flags": [
+        "outside_road_roi_check",
+        "low_detection_confidence_review"
+      ]
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        236,
+        135,
+        254,
+        150
+      ],
+      "confidence": 0.2792,
+      "road_contact_approx_xy": [
+        245,
+        150
+      ],
+      "review_flags": [
+        "outside_road_roi_check",
+        "low_detection_confidence_review"
+      ]
+    }
+  ],
+  "legal_violation_verdict": null,
+  "note": "A single frame cannot establish parking/standing duration or prove violation. Restricted-zone overlap is a candidate for human review; zones and lane geometry require per-camera calibration and verified local rules."
+}

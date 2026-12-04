@@ -1,0 +1,9 @@
+{
+  "frames": 91,
+  "processed": 91,
+  "raw_zero_detection_frames": 50,
+  "gamma_increased_detection_count_frames": 8,
+  "clahe_increased_detection_count_frames": 3,
+  "confidence": 0.2,
+  "interpretation": "Higher count means added detector candidates, not verified true positives; both methods can add false positives."
+}

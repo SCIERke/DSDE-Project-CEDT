@@ -1,0 +1,87 @@
+{
+  "camera_id": "36",
+  "status": "draft_unverified",
+  "coordinate_note": "Normalized image coordinates [0,1]. Human review required before use for lane or violation decisions.",
+  "road_polygon": [
+    [
+      0.0,
+      0.41
+    ],
+    [
+      1.0,
+      0.37
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "curb_lines": [
+    {
+      "name": "upper_median_edge",
+      "points": [
+        [
+          0.0,
+          0.62
+        ],
+        [
+          0.18,
+          0.59
+        ],
+        [
+          0.42,
+          0.6
+        ],
+        [
+          0.68,
+          0.62
+        ],
+        [
+          1.0,
+          0.57
+        ]
+      ]
+    }
+  ],
+  "lane_lines": [
+    {
+      "name": "visible_dashed_lane_1",
+      "points": [
+        [
+          0.42,
+          0.64
+        ],
+        [
+          0.55,
+          0.79
+        ],
+        [
+          0.61,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "visible_dashed_lane_2",
+      "points": [
+        [
+          0.68,
+          0.63
+        ],
+        [
+          0.77,
+          0.79
+        ],
+        [
+          0.88,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "note": "Complex multi-arm junction under a flyover; this polygon covers only the visible lower carriageway, not every approach."
+}

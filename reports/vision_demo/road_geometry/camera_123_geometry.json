@@ -1,0 +1,70 @@
+{
+  "camera_id": "123",
+  "status": "draft_unverified",
+  "coordinate_note": "Normalized image coordinates [0,1]. Human review required before use for lane or violation decisions.",
+  "road_polygon": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.79,
+      0.0
+    ],
+    [
+      0.8,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "curb_lines": [
+    {
+      "name": "curb_next_to_sidewalk",
+      "points": [
+        [
+          0.79,
+          0.0
+        ],
+        [
+          0.78,
+          0.35
+        ],
+        [
+          0.79,
+          0.68
+        ],
+        [
+          0.8,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "lane_lines": [
+    {
+      "name": "visible_lane_divider",
+      "points": [
+        [
+          0.54,
+          0.0
+        ],
+        [
+          0.54,
+          0.34
+        ],
+        [
+          0.55,
+          0.7
+        ],
+        [
+          0.55,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "note": "Elevated oblique view; red-white curb is visible on sidewalk side, but no-parking legal extent needs local verification."
+}

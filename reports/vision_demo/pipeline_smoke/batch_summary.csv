@@ -1,0 +1,3 @@
+﻿camera_id,image,status,vehicle_count,quality_flags,calibration_present,geometry_status,preprocessing,legal_violation_verdict,error
+123,100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260825_061005.jpg,ok,0,,True,draft_unverified,gamma,,
+123,100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_210049.jpg,ok,0,low_light_review,True,draft_unverified,gamma,,

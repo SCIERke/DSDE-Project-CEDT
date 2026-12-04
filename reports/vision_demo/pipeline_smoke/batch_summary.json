@@ -1,0 +1,46 @@
+{
+  "input_root": "100_cameras/cctv_images",
+  "selection": "sorted image paths, evenly spaced within each requested camera folder",
+  "requested_camera_ids": [
+    "123"
+  ],
+  "sample_per_camera": 2,
+  "selected_frames": 2,
+  "processed_frames": 2,
+  "failed_frames": 0,
+  "vehicles_detected": 0,
+  "quality_flag_frame_counts": {
+    "low_light_review": 1
+  },
+  "calibration_present": false,
+  "legal_violation_verdict_available": false,
+  "model": "YOLO11n pretrained on COCO; vehicle detection only",
+  "preprocessing": "gamma",
+  "config_dir": "reports/vision_demo/road_geometry",
+  "frames": [
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260825_061005.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [],
+      "calibration_present": true,
+      "geometry_status": "draft_unverified",
+      "preprocessing": "gamma",
+      "legal_violation_verdict": null
+    },
+    {
+      "camera_id": "123",
+      "image": "100_cameras/cctv_images/123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_210049.jpg",
+      "status": "ok",
+      "vehicle_count": 0,
+      "quality_flags": [
+        "low_light_review"
+      ],
+      "calibration_present": true,
+      "geometry_status": "draft_unverified",
+      "preprocessing": "gamma",
+      "legal_violation_verdict": null
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "camera_id": "1028",
+  "sequence": [
+    {
+      "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_061012.jpg",
+      "timestamp": "2026-08-25T06:10:12",
+      "width": 352,
+      "height": 288,
+      "detections": [
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            182,
+            130,
+            208,
+            152
+          ],
+          "confidence": 0.5259,
+          "road_contact_approx_xy": [
+            195,
+            152
+          ],
+          "review_flags": [
+            "outside_road_roi_check"
+          ]
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            209,
+            130,
+            237,
+            154
+          ],
+          "confidence": 0.4728,
+          "road_contact_approx_xy": [
+            223,
+            154
+          ],
+          "review_flags": [
+            "outside_road_roi_check"
+          ]
+        }
+      ],
+      "quality_flags": []
+    },
+    {
+      "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_062100.jpg",
+      "timestamp": "2026-08-25T06:21:00",
+      "width": 352,
+      "height": 288,
+      "detections": [
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            232,
+            165,
+            352,
+            256
+          ],
+          "confidence": 0.9226,
+          "road_contact_approx_xy": [
+            292,
+            256
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            0,
+            157,
+            19,
+            193
+          ],
+          "confidence": 0.6024,
+          "road_contact_approx_xy": [
+            9,
+            193
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            194,
+            130,
+            223,
+            157
+          ],
+          "confidence": 0.4616,
+          "road_contact_approx_xy": [
+            208,
+            157
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            266,
+            132,
+            277,
+            138
+          ],
+          "confidence": 0.2809,
+          "road_contact_approx_xy": [
+            271,
+            138
+          ],
+          "review_flags": [
+            "outside_road_roi_check",
+            "low_detection_confidence_review"
+          ]
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            236,
+            135,
+            254,
+            150
+          ],
+          "confidence": 0.2792,
+          "road_contact_approx_xy": [
+            245,
+            150
+          ],
+          "review_flags": [
+            "outside_road_roi_check",
+            "low_detection_confidence_review"
+          ]
+        }
+      ],
+      "quality_flags": []
+    },
+    {
+      "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_063115.jpg",
+      "timestamp": "2026-08-25T06:31:15",
+      "width": 352,
+      "height": 288,
+      "detections": [
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            72,
+            211,
+            249,
+            287
+          ],
+          "confidence": 0.7657,
+          "road_contact_approx_xy": [
+            160,
+            287
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "truck",
+          "bbox_xyxy": [
+            134,
+            96,
+            212,
+            160
+          ],
+          "confidence": 0.5977,
+          "road_contact_approx_xy": [
+            173,
+            160
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "bus",
+          "bbox_xyxy": [
+            133,
+            96,
+            213,
+            160
+          ],
+          "confidence": 0.3574,
+          "road_contact_approx_xy": [
+            173,
+            160
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "truck",
+          "bbox_xyxy": [
+            0,
+            209,
+            20,
+            286
+          ],
+          "confidence": 0.2293,
+          "road_contact_approx_xy": [
+            10,
+            286
+          ],
+          "review_flags": [
+            "low_detection_confidence_review"
+          ]
+        },
+        {
+          "class": "truck",
+          "bbox_xyxy": [
+            218,
+            129,
+            242,
+            152
+          ],
+          "confidence": 0.2158,
+          "road_contact_approx_xy": [
+            230,
+            152
+          ],
+          "review_flags": [
+            "outside_road_roi_check",
+            "low_detection_confidence_review"
+          ]
+        }
+      ],
+      "quality_flags": []
+    },
+    {
+      "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_064054.jpg",
+      "timestamp": "2026-08-25T06:40:54",
+      "width": 352,
+      "height": 288,
+      "detections": [
+        {
+          "class": "truck",
+          "bbox_xyxy": [
+            204,
+            113,
+            247,
+            152
+          ],
+          "confidence": 0.7091,
+          "road_contact_approx_xy": [
+            225,
+            152
+          ],
+          "review_flags": [
+            "outside_road_roi_check"
+          ]
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            266,
+            184,
+            275,
+            190
+          ],
+          "confidence": 0.202,
+          "road_contact_approx_xy": [
+            270,
+            190
+          ],
+          "review_flags": [
+            "low_detection_confidence_review"
+          ]
+        }
+      ],
+      "quality_flags": []
+    },
+    {
+      "image": "/Users/pogus-mac/Documents/Project-VScode/DSDE-Project-CEDT/100_cameras/cctv_images/1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260825_065053.jpg",
+      "timestamp": "2026-08-25T06:50:53",
+      "width": 352,
+      "height": 288,
+      "detections": [
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            30,
+            155,
+            125,
+            218
+          ],
+          "confidence": 0.9348,
+          "road_contact_approx_xy": [
+            77,
+            218
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            192,
+            129,
+            221,
+            158
+          ],
+          "confidence": 0.5614,
+          "road_contact_approx_xy": [
+            206,
+            158
+          ],
+          "review_flags": []
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            239,
+            135,
+            253,
+            150
+          ],
+          "confidence": 0.4346,
+          "road_contact_approx_xy": [
+            246,
+            150
+          ],
+          "review_flags": [
+            "outside_road_roi_check"
+          ]
+        },
+        {
+          "class": "car",
+          "bbox_xyxy": [
+            187,
+            131,
+            200,
+            151
+          ],
+          "confidence": 0.42,
+          "road_contact_approx_xy": [
+            193,
+            151
+          ],
+          "review_flags": [
+            "outside_road_roi_check"
+          ]
+        },
+        {
+          "class": "truck",
+          "bbox_xyxy": [
+            192,
+            129,
+            221,
+            158
+          ],
+          "confidence": 0.3349,
+          "road_contact_approx_xy": [
+            206,
+            158
+          ],
+          "review_flags": [
+            "low_detection_confidence_review"
+          ]
+        }
+      ],
+      "quality_flags": []
+    }
+  ],
+  "max_gap_seconds": 1200,
+  "association": "greedy adjacent-frame bounding-box IoU",
+  "tracks": [
+    {
+      "track_id": 1,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:10:12",
+      "last_seen": "2026-08-25T06:10:12",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 0,
+          "timestamp": "2026-08-25T06:10:12",
+          "bbox_xyxy": [
+            182,
+            130,
+            208,
+            152
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 2,
+      "class": "car",
+      "observation_count": 2,
+      "first_seen": "2026-08-25T06:10:12",
+      "last_seen": "2026-08-25T06:21:00",
+      "elapsed_seconds": 648.0,
+      "max_step_drift_fraction": 0.03205,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 0,
+          "timestamp": "2026-08-25T06:10:12",
+          "bbox_xyxy": [
+            209,
+            130,
+            237,
+            154
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        },
+        {
+          "frame_index": 1,
+          "timestamp": "2026-08-25T06:21:00",
+          "bbox_xyxy": [
+            194,
+            130,
+            223,
+            157
+          ],
+          "iou_with_previous": 0.3003,
+          "center_drift_fraction": 0.03205
+        }
+      ]
+    },
+    {
+      "track_id": 3,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:21:00",
+      "last_seen": "2026-08-25T06:21:00",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 1,
+          "timestamp": "2026-08-25T06:21:00",
+          "bbox_xyxy": [
+            232,
+            165,
+            352,
+            256
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 4,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:21:00",
+      "last_seen": "2026-08-25T06:21:00",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 1,
+          "timestamp": "2026-08-25T06:21:00",
+          "bbox_xyxy": [
+            0,
+            157,
+            19,
+            193
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 5,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:21:00",
+      "last_seen": "2026-08-25T06:21:00",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 1,
+          "timestamp": "2026-08-25T06:21:00",
+          "bbox_xyxy": [
+            266,
+            132,
+            277,
+            138
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 6,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:21:00",
+      "last_seen": "2026-08-25T06:21:00",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 1,
+          "timestamp": "2026-08-25T06:21:00",
+          "bbox_xyxy": [
+            236,
+            135,
+            254,
+            150
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 7,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:31:15",
+      "last_seen": "2026-08-25T06:31:15",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 2,
+          "timestamp": "2026-08-25T06:31:15",
+          "bbox_xyxy": [
+            72,
+            211,
+            249,
+            287
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 8,
+      "class": "truck",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:31:15",
+      "last_seen": "2026-08-25T06:31:15",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 2,
+          "timestamp": "2026-08-25T06:31:15",
+          "bbox_xyxy": [
+            134,
+            96,
+            212,
+            160
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 9,
+      "class": "bus",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:31:15",
+      "last_seen": "2026-08-25T06:31:15",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 2,
+          "timestamp": "2026-08-25T06:31:15",
+          "bbox_xyxy": [
+            133,
+            96,
+            213,
+            160
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 10,
+      "class": "truck",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:31:15",
+      "last_seen": "2026-08-25T06:31:15",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 2,
+          "timestamp": "2026-08-25T06:31:15",
+          "bbox_xyxy": [
+            0,
+            209,
+            20,
+            286
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 11,
+      "class": "truck",
+      "observation_count": 2,
+      "first_seen": "2026-08-25T06:31:15",
+      "last_seen": "2026-08-25T06:40:54",
+      "elapsed_seconds": 579.0,
+      "max_step_drift_fraction": 0.02018,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 2,
+          "timestamp": "2026-08-25T06:31:15",
+          "bbox_xyxy": [
+            218,
+            129,
+            242,
+            152
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        },
+        {
+          "frame_index": 3,
+          "timestamp": "2026-08-25T06:40:54",
+          "bbox_xyxy": [
+            204,
+            113,
+            247,
+            152
+          ],
+          "iou_with_previous": 0.3292,
+          "center_drift_fraction": 0.02018
+        }
+      ]
+    },
+    {
+      "track_id": 12,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:40:54",
+      "last_seen": "2026-08-25T06:40:54",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 3,
+          "timestamp": "2026-08-25T06:40:54",
+          "bbox_xyxy": [
+            266,
+            184,
+            275,
+            190
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 13,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:50:53",
+      "last_seen": "2026-08-25T06:50:53",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 4,
+          "timestamp": "2026-08-25T06:50:53",
+          "bbox_xyxy": [
+            30,
+            155,
+            125,
+            218
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 14,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:50:53",
+      "last_seen": "2026-08-25T06:50:53",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 4,
+          "timestamp": "2026-08-25T06:50:53",
+          "bbox_xyxy": [
+            192,
+            129,
+            221,
+            158
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 15,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:50:53",
+      "last_seen": "2026-08-25T06:50:53",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 4,
+          "timestamp": "2026-08-25T06:50:53",
+          "bbox_xyxy": [
+            239,
+            135,
+            253,
+            150
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 16,
+      "class": "car",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:50:53",
+      "last_seen": "2026-08-25T06:50:53",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 4,
+          "timestamp": "2026-08-25T06:50:53",
+          "bbox_xyxy": [
+            187,
+            131,
+            200,
+            151
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "track_id": 17,
+      "class": "truck",
+      "observation_count": 1,
+      "first_seen": "2026-08-25T06:50:53",
+      "last_seen": "2026-08-25T06:50:53",
+      "elapsed_seconds": 0.0,
+      "max_step_drift_fraction": 0.0,
+      "same_location_persistence_candidate": false,
+      "review_note": null,
+      "observations": [
+        {
+          "frame_index": 4,
+          "timestamp": "2026-08-25T06:50:53",
+          "bbox_xyxy": [
+            192,
+            129,
+            221,
+            158
+          ],
+          "iou_with_previous": null,
+          "center_drift_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "legal_violation_verdict": null,
+  "note": "Same-location persistence is a human-review candidate only; IoU is not proof of vehicle identity or illegal parking."
+}
