@@ -30,6 +30,22 @@ PYTHONPATH=src python src/vision/batch_analyze.py \
 
 Use `--preprocessing gamma` or `--preprocessing clahe` to compare enhancement inputs. Optional camera configs are loaded from `--config-dir`; files must be named `camera_<id>_geometry.json` and use normalized image coordinates in `[0,1]`.
 
+## Full-dataset annotations
+
+To export compact bounding-box proposals for every image without duplicating all source frames as rendered files:
+
+```bash
+PYTHONPATH=src python src/vision/export_annotations.py \
+  --input-root 100_cameras/cctv_images \
+  --out reports/vision_demo/full_dataset/vehicle_annotations.jsonl \
+  --model models/yolo11n.pt \
+  --batch-size 64 --imgsz 960 \
+  --samples-dir reports/vision_demo/full_dataset/annotated_samples \
+  --render-samples-per-camera 1
+```
+
+The JSONL file has one record per source frame, with pixel and normalized vehicle boxes, confidence, and image-quality review flags. It also writes a summary JSON. Optional annotated sample images are rendered for visual review; source images are never changed. These are pretrained detector proposals, not human-reviewed labels or legal violation findings.
+
 ## Model and output semantics
 
 - Baseline checkpoint: YOLO11n pretrained on COCO; the prototype retains car, motorcycle, bus and truck classes.

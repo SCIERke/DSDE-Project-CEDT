@@ -1,9 +1,11 @@
+import json
 from pathlib import Path
 
 import pytest
 
 from vision import batch_analyze
 from vision.batch_analyze import select_images
+from vision.export_annotations import export_dataset
 
 
 def test_select_images_evenly_spaced_and_deterministic(tmp_path: Path):
@@ -51,4 +53,51 @@ def test_run_batch_keeps_going_after_unreadable_frame(tmp_path: Path, monkeypatc
     assert result["failed_frames"] == 1
     assert result["vehicles_detected"] == 1
     assert result["legal_violation_verdict_available"] is False
+
+
+def test_export_annotations_writes_boxes_and_handles_bad_frame(tmp_path: Path, monkeypatch):
+    import cv2
+    import numpy as np
+
+    class Scalar:
+        def __init__(self, value):
+            self.value = value
+
+        def item(self):
+            return self.value
+
+    class Box:
+        cls = Scalar(2)
+        conf = Scalar(0.8)
+        xyxy = np.array([[10, 20, 50, 60]])
+
+    class FakeModel:
+        def __init__(self, _model_path):
+            pass
+
+        def predict(self, images, **_kwargs):
+            return [type("Result", (), {"boxes": [Box()]})() for _ in images]
+
+    source = tmp_path / "source" / "1028"
+    source.mkdir(parents=True)
+    good = source / "frame.jpg"
+    assert cv2.imwrite(str(good), np.full((100, 100, 3), 180, dtype=np.uint8))
+    (source / "unreadable.jpg").write_bytes(b"bad image")
+    monkeypatch.setattr("vision.export_annotations.YOLO", FakeModel)
+
+    output = tmp_path / "annotations.jsonl"
+    sample_dir = tmp_path / "samples"
+    summary = export_dataset(
+        tmp_path / "source", output, tmp_path / "model.pt", batch_size=2,
+        samples_dir=sample_dir, render_samples_per_camera=1,
+    )
+
+    records = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
+    assert summary["total_frames"] == 2
+    assert summary["processed_frames"] == 1
+    assert summary["failed_frames"] == 1
+    good_record = next(row for row in records if row["status"] == "ok")
+    assert good_record["detections"][0]["bbox_normalized_xyxy"] == [0.1, 0.2, 0.5, 0.6]
+    assert good_record["legal_violation_verdict"] is None
+    assert len(list(sample_dir.glob("*_annotated.jpg"))) == 1
 
