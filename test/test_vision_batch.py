@@ -6,6 +6,7 @@ import pytest
 from vision import batch_analyze
 from vision.batch_analyze import select_images
 from vision.export_annotations import export_dataset
+from vision.annotate_camera_geometry import annotate, sample_frames
 
 
 def test_select_images_evenly_spaced_and_deterministic(tmp_path: Path):
@@ -100,4 +101,25 @@ def test_export_annotations_writes_boxes_and_handles_bad_frame(tmp_path: Path, m
     assert good_record["detections"][0]["bbox_normalized_xyxy"] == [0.1, 0.2, 0.5, 0.6]
     assert good_record["legal_violation_verdict"] is None
     assert len(list(sample_dir.glob("*_annotated.jpg"))) == 1
+
+
+def test_geometry_annotation_is_normalized_and_explicitly_unverified(tmp_path: Path):
+    import cv2
+    import numpy as np
+
+    folder = tmp_path / "1028"
+    folder.mkdir()
+    for name in ["a.jpg", "b.jpg", "c.jpg", "d.jpg"]:
+        assert cv2.imwrite(str(folder / name), np.full((100, 120, 3), (70, 80, 90), dtype=np.uint8))
+    first = sample_frames(folder, 3, 42)
+    second = sample_frames(folder, 3, 42)
+    assert first == second
+    image = cv2.imread(str(first[0]))
+    geometry, overlay = annotate(image)
+    assert geometry["status"] == "draft_auto_needs_human_review"
+    assert geometry["review_required"] is True
+    assert geometry["road_mask_coverage"] > 0
+    assert overlay.shape == image.shape
+    for x, y in geometry["road_polygon"]:
+        assert 0 <= x <= 1 and 0 <= y <= 1
 

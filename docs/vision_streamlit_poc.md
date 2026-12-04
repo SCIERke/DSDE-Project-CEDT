@@ -46,6 +46,19 @@ PYTHONPATH=src python src/vision/export_annotations.py \
 
 The JSONL file has one record per source frame, with pixel and normalized vehicle boxes, confidence, and image-quality review flags. It also writes a summary JSON. Optional annotated sample images are rendered for visual review; source images are never changed. These are pretrained detector proposals, not human-reviewed labels or legal violation findings.
 
+## Camera road and lane geometry drafts
+
+Generate normalized road-area, road-edge, and lane-marking candidates for all cameras, with three deterministic random frames per camera for review:
+
+```bash
+PYTHONPATH=src python src/vision/annotate_camera_geometry.py \
+  --input-root 100_cameras/cctv_images \
+  --out-dir reports/vision_demo/road_geometry/full_dataset \
+  --samples-per-camera 3 --seed 20261205
+```
+
+The output contains one draft geometry JSON per camera, 300 per-frame sample annotations and overlays, three contact sheets, and a sample-review report. Yellow tint is the estimated road area, magenta lines are road-edge candidates, and blue lines are lane-marking candidates. This uses OpenCV color/edge heuristics rather than a trained road-segmentation model. All results are low-confidence and unverified; sampled visual review found false lane candidates and edge spill onto sidewalks/intersections. Correct each camera's geometry manually before using it in a violation or parking decision.
+
 ## Model and output semantics
 
 - Baseline checkpoint: YOLO11n pretrained on COCO; the prototype retains car, motorcycle, bus and truck classes.
@@ -58,3 +71,5 @@ The JSONL file has one record per source frame, with pixel and normalized vehicl
 ## Reproducible model improvement path
 
 Create a labeled set with vehicle boxes and per-camera road/curb/lane/no-parking geometry, split training and evaluation by camera, report precision/recall by lighting and occlusion, then fine-tune a detector only if the held-out-camera results beat the pretrained baseline. Do not train or report a violation classifier until violations themselves have human-reviewed labels and temporal evidence.
+
+Review results and caveats for the all-camera geometry run are in `reports/vision_demo/road_geometry/full_dataset/sample_review_notes.md` and `camera_sample_review.json`.

@@ -1,0 +1,1411 @@
+{
+  "status": "draft_auto_needs_human_review",
+  "seed": 20261205,
+  "samples_per_camera": 3,
+  "camera_count": 100,
+  "sample_frame_count": 300,
+  "method_note": "OpenCV low-chroma road-surface proposal and line-marking candidates; not human-verified, not a legal-zone map.",
+  "visual_review_note": "All three sampled contact sheets were inspected. Some overlays include false lane candidates and road-boundary spill onto sidewalks/intersections; treat every camera result as a starting point for manual correction, not accepted ground truth.",
+  "cameras": [
+    {
+      "camera_id": "11",
+      "sample_count": 3,
+      "samples": [
+        "11/11_ใกล้ซอยราชวิถี-6-ถนนราชวิถี_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260826_070510.jpg",
+        "11/11_ใกล้ซอยราชวิถี-6-ถนนราชวิถี_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260830_155509.jpg",
+        "11/11_ใกล้ซอยราชวิถี-6-ถนนราชวิถี_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260831_102008.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7124,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.983,
+      "review_required": true
+    },
+    {
+      "camera_id": "18",
+      "sample_count": 3,
+      "samples": [
+        "18/18_แยกสะพานแดง-ด้านถนนทหาร_รถมุ่งหน้าไปแยกเกียกกาย_20260827_111556.jpg",
+        "18/18_แยกสะพานแดง-ด้านถนนทหาร_รถมุ่งหน้าไปแยกเกียกกาย_20260828_105602.jpg",
+        "18/18_แยกสะพานแดง-ด้านถนนทหาร_รถมุ่งหน้าไปแยกเกียกกาย_20260830_100054.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7206,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9997,
+      "review_required": true
+    },
+    {
+      "camera_id": "26",
+      "sample_count": 3,
+      "samples": [
+        "26/26_แยกบุคคโล-ด้านถนนเจริญนคร_รถมาจากแยกเจริญนคร_20260825_070044.jpg",
+        "26/26_แยกบุคคโล-ด้านถนนเจริญนคร_รถมาจากแยกเจริญนคร_20260827_135541.jpg",
+        "26/26_แยกบุคคโล-ด้านถนนเจริญนคร_รถมาจากแยกเจริญนคร_20260830_141542.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.716,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.998,
+      "review_required": true
+    },
+    {
+      "camera_id": "32",
+      "sample_count": 3,
+      "samples": [
+        "32/32_แยกบางยี่เรือ-ด้านถนนเทอดไท_รถมาจากแยกตลาดพลู_20260827_142044.jpg",
+        "32/32_แยกบางยี่เรือ-ด้านถนนเทอดไท_รถมาจากแยกตลาดพลู_20260829_170041.jpg",
+        "32/32_แยกบางยี่เรือ-ด้านถนนเทอดไท_รถมาจากแยกตลาดพลู_20260830_173542.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.713,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9971,
+      "review_required": true
+    },
+    {
+      "camera_id": "36",
+      "sample_count": 3,
+      "samples": [
+        "36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260829_201549.jpg",
+        "36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260830_072048.jpg",
+        "36/36_แยกรัชดา-ราชพฤกษ์-ด้านถนนราช_รถมาจากแยกตากสิน_20260830_134549.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7078,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9962,
+      "review_required": true
+    },
+    {
+      "camera_id": "68",
+      "sample_count": 3,
+      "samples": [
+        "68/68_หน้าธนาคารกรุงเทพ-สาขาวรจัก_รถมาจากแยกแม้นศรี-มุ่งหน้าไ_20260829_163122.jpg",
+        "68/68_หน้าธนาคารกรุงเทพ-สาขาวรจัก_รถมาจากแยกแม้นศรี-มุ่งหน้าไ_20260831_085119.jpg",
+        "68/68_หน้าธนาคารกรุงเทพ-สาขาวรจัก_รถมาจากแยกแม้นศรี-มุ่งหน้าไ_20260831_151121.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6598,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.988,
+      "review_required": true
+    },
+    {
+      "camera_id": "70",
+      "sample_count": 3,
+      "samples": [
+        "70/70_หน้าธนาคารแห่งประเทศไทย-ถนน_รถมาจากแยกเทเวศร์มุ่งหน้าไ_20260827_190121.jpg",
+        "70/70_หน้าธนาคารแห่งประเทศไทย-ถนน_รถมาจากแยกเทเวศร์มุ่งหน้าไ_20260828_122625.jpg",
+        "70/70_หน้าธนาคารแห่งประเทศไทย-ถนน_รถมาจากแยกเทเวศร์มุ่งหน้าไ_20260828_192122.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6585,
+      "mean_lane_candidates": 1.33,
+      "sample_polygon_mean_iou": 0.9146,
+      "review_required": true
+    },
+    {
+      "camera_id": "75",
+      "sample_count": 3,
+      "samples": [
+        "75/75_แยกรัชดา-นราธิวาส-ด้านถนนนรา_รถมาจากแยกด่วนสาธุประดิษฐ์_20260829_084046.jpg",
+        "75/75_แยกรัชดา-นราธิวาส-ด้านถนนนรา_รถมาจากแยกด่วนสาธุประดิษฐ์_20260829_173047.jpg",
+        "75/75_แยกรัชดา-นราธิวาส-ด้านถนนนรา_รถมาจากแยกด่วนสาธุประดิษฐ์_20260831_210047.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7077,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9913,
+      "review_required": true
+    },
+    {
+      "camera_id": "82",
+      "sample_count": 3,
+      "samples": [
+        "82/82_สะพานลอยใกล้ซอยราชปรารภ-3-ถน_รถมาจากแยกหมอเหล็ง-มุ่งหน้า_20260825_111109.jpg",
+        "82/82_สะพานลอยใกล้ซอยราชปรารภ-3-ถน_รถมาจากแยกหมอเหล็ง-มุ่งหน้า_20260825_161112.jpg",
+        "82/82_สะพานลอยใกล้ซอยราชปรารภ-3-ถน_รถมาจากแยกหมอเหล็ง-มุ่งหน้า_20260829_152112.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6788,
+      "mean_lane_candidates": 3.0,
+      "sample_polygon_mean_iou": 0.9868,
+      "review_required": true
+    },
+    {
+      "camera_id": "88",
+      "sample_count": 3,
+      "samples": [
+        "88/88_แยกจันทน์-สาธุประดิษฐ์-ด้านถ_รถมุ่งหน้าไปแยกจันทน์-นราธิ_20260826_061040.jpg",
+        "88/88_แยกจันทน์-สาธุประดิษฐ์-ด้านถ_รถมุ่งหน้าไปแยกจันทน์-นราธิ_20260826_172037.jpg",
+        "88/88_แยกจันทน์-สาธุประดิษฐ์-ด้านถ_รถมุ่งหน้าไปแยกจันทน์-นราธิ_20260830_090536.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7079,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9964,
+      "review_required": true
+    },
+    {
+      "camera_id": "112",
+      "sample_count": 3,
+      "samples": [
+        "112/112_แยกเทียมร่วมมิตร(ถนนเทียมร่_รถมุ่งหน้าไปแยกห้วยขวาง_20260827_102038.jpg",
+        "112/112_แยกเทียมร่วมมิตร(ถนนเทียมร่_รถมุ่งหน้าไปแยกห้วยขวาง_20260827_202540.jpg",
+        "112/112_แยกเทียมร่วมมิตร(ถนนเทียมร่_รถมุ่งหน้าไปแยกห้วยขวาง_20260829_085538.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6868,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9931,
+      "review_required": true
+    },
+    {
+      "camera_id": "118",
+      "sample_count": 3,
+      "samples": [
+        "118/118_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากแยกสุทธิสาร_20260827_113048.jpg",
+        "118/118_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากแยกสุทธิสาร_20260829_081555.jpg",
+        "118/118_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากแยกสุทธิสาร_20260830_062548.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7177,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9987,
+      "review_required": true
+    },
+    {
+      "camera_id": "119",
+      "sample_count": 3,
+      "samples": [
+        "119/119_แยกรัชดา-สุทธิสาร-ด้านถนนรัช_รถมาจากแยกห้วยขวาง_20260827_150552.jpg",
+        "119/119_แยกรัชดา-สุทธิสาร-ด้านถนนรัช_รถมาจากแยกห้วยขวาง_20260829_170050.jpg",
+        "119/119_แยกรัชดา-สุทธิสาร-ด้านถนนรัช_รถมาจากแยกห้วยขวาง_20260831_175552.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7093,
+      "mean_lane_candidates": 0.33,
+      "sample_polygon_mean_iou": 0.9978,
+      "review_required": true
+    },
+    {
+      "camera_id": "120",
+      "sample_count": 3,
+      "samples": [
+        "120/120_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากซอยลาดพร้าว-64_20260826_185050.jpg",
+        "120/120_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากซอยลาดพร้าว-64_20260829_090049.jpg",
+        "120/120_แยกรัชดา-สุทธิสาร-ด้านถนนสุท_รถมาจากซอยลาดพร้าว-64_20260830_090049.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7134,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9984,
+      "review_required": true
+    },
+    {
+      "camera_id": "123",
+      "sample_count": 3,
+      "samples": [
+        "123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260828_120654.jpg",
+        "123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_100048.jpg",
+        "123/123_แยกรัชดา-ลาดพร้าว-ด้านถนนรัช_รถมาจากแยกรัชดา-สุทธิสาร_20260831_132055.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6873,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9945,
+      "review_required": true
+    },
+    {
+      "camera_id": "124",
+      "sample_count": 3,
+      "samples": [
+        "124/124_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกโชคชัย-4_20260825_151549.jpg",
+        "124/124_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกโชคชัย-4_20260829_101048.jpg",
+        "124/124_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกโชคชัย-4_20260831_071551.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7148,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9973,
+      "review_required": true
+    },
+    {
+      "camera_id": "125",
+      "sample_count": 3,
+      "samples": [
+        "125/125_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกรัชโยธินมุ่งหน้า_20260825_182049.jpg",
+        "125/125_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกรัชโยธินมุ่งหน้า_20260829_150050.jpg",
+        "125/125_แยกรัชดา-ลาดพร้าว-ด้านถนนลาด_รถมาจากแยกรัชโยธินมุ่งหน้า_20260830_131049.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7094,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9966,
+      "review_required": true
+    },
+    {
+      "camera_id": "126",
+      "sample_count": 3,
+      "samples": [
+        "126/126_TF2-JJ-S66-02-สะพานลอยซอยรัชดาภิเษก-30_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260826_151500.jpg",
+        "126/126_TF2-JJ-S66-02-สะพานลอยซอยรัชดาภิเษก-30_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260829_174501.jpg",
+        "126/126_TF2-JJ-S66-02-สะพานลอยซอยรัชดาภิเษก-30_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260831_204501.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.721,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9997,
+      "review_required": true
+    },
+    {
+      "camera_id": "127",
+      "sample_count": 3,
+      "samples": [
+        "127/127_สะพานลอยซอยรัชดาภิเษก-30-ใกล้_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260825_173615.jpg",
+        "127/127_สะพานลอยซอยรัชดาภิเษก-30-ใกล้_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260827_095113.jpg",
+        "127/127_สะพานลอยซอยรัชดาภิเษก-30-ใกล้_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260830_151115.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7177,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9985,
+      "review_required": true
+    },
+    {
+      "camera_id": "135",
+      "sample_count": 3,
+      "samples": [
+        "135/135_สะพานลอยหน้าโตโยต้าชัวร์-ถน_หน้ารถมาจากแยกรัชโยธิน-มุ่ง_20260826_110619.jpg",
+        "135/135_สะพานลอยหน้าโตโยต้าชัวร์-ถน_หน้ารถมาจากแยกรัชโยธิน-มุ่ง_20260828_113618.jpg",
+        "135/135_สะพานลอยหน้าโตโยต้าชัวร์-ถน_หน้ารถมาจากแยกรัชโยธิน-มุ่ง_20260828_115624.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7079,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9944,
+      "review_required": true
+    },
+    {
+      "camera_id": "136",
+      "sample_count": 3,
+      "samples": [
+        "136/136_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260825_122612.jpg",
+        "136/136_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260828_122122.jpg",
+        "136/136_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260830_140112.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.692,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9894,
+      "review_required": true
+    },
+    {
+      "camera_id": "137",
+      "sample_count": 3,
+      "samples": [
+        "137/137_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260827_195113.jpg",
+        "137/137_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260828_083611.jpg",
+        "137/137_สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260830_082621.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6878,
+      "mean_lane_candidates": 3.0,
+      "sample_polygon_mean_iou": 0.9808,
+      "review_required": true
+    },
+    {
+      "camera_id": "139",
+      "sample_count": 3,
+      "samples": [
+        "139/139_สะพานลอยหน้าโรงเรียนหอวัง-ถ_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260829_192619.jpg",
+        "139/139_สะพานลอยหน้าโรงเรียนหอวัง-ถ_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260831_155620.jpg",
+        "139/139_สะพานลอยหน้าโรงเรียนหอวัง-ถ_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260831_180618.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6714,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.8991,
+      "review_required": true
+    },
+    {
+      "camera_id": "141",
+      "sample_count": 3,
+      "samples": [
+        "141/141_สะพานลอยหน้าบริษัท-ปตท.-จำกั_รถมาจากห้าแยกลาดพร้าว-ขาออก_20260826_112119.jpg",
+        "141/141_สะพานลอยหน้าบริษัท-ปตท.-จำกั_รถมาจากห้าแยกลาดพร้าว-ขาออก_20260829_145617.jpg",
+        "141/141_สะพานลอยหน้าบริษัท-ปตท.-จำกั_รถมาจากห้าแยกลาดพร้าว-ขาออก_20260830_141617.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6642,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9951,
+      "review_required": true
+    },
+    {
+      "camera_id": "150",
+      "sample_count": 3,
+      "samples": [
+        "150/150_สะพานลอยใกล้-โรงเรียนสามเสน_รถมาจากแยกอารีย์สัมพันธ์-มุ_20260828_121112.jpg",
+        "150/150_สะพานลอยใกล้-โรงเรียนสามเสน_รถมาจากแยกอารีย์สัมพันธ์-มุ_20260828_133113.jpg",
+        "150/150_สะพานลอยใกล้-โรงเรียนสามเสน_รถมาจากแยกอารีย์สัมพันธ์-มุ_20260830_113104.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6521,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9415,
+      "review_required": true
+    },
+    {
+      "camera_id": "158",
+      "sample_count": 3,
+      "samples": [
+        "158/158_สะพานลอยใกล้ซอยเจริญนคร-46_ถนนเจริญนคร-ขาเข้า_20260825_145604.jpg",
+        "158/158_สะพานลอยใกล้ซอยเจริญนคร-46_ถนนเจริญนคร-ขาเข้า_20260826_112604.jpg",
+        "158/158_สะพานลอยใกล้ซอยเจริญนคร-46_ถนนเจริญนคร-ขาเข้า_20260826_152106.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6801,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9884,
+      "review_required": true
+    },
+    {
+      "camera_id": "169",
+      "sample_count": 3,
+      "samples": [
+        "169/169_สะพานลอยหน้าวัดเสาหิน-ใกล้ซ_รถมาจากสะพานพระราม-7-มุ่งหน้_20260825_140623.jpg",
+        "169/169_สะพานลอยหน้าวัดเสาหิน-ใกล้ซ_รถมาจากสะพานพระราม-7-มุ่งหน้_20260828_091628.jpg",
+        "169/169_สะพานลอยหน้าวัดเสาหิน-ใกล้ซ_รถมาจากสะพานพระราม-7-มุ่งหน้_20260828_185620.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6863,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9872,
+      "review_required": true
+    },
+    {
+      "camera_id": "170",
+      "sample_count": 3,
+      "samples": [
+        "170/170_สะพานลอยใกล้โรงพยาบาลวุฒิส_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260827_165115.jpg",
+        "170/170_สะพานลอยใกล้โรงพยาบาลวุฒิส_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260830_173612.jpg",
+        "170/170_สะพานลอยใกล้โรงพยาบาลวุฒิส_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260830_203612.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7105,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9981,
+      "review_required": true
+    },
+    {
+      "camera_id": "176",
+      "sample_count": 3,
+      "samples": [
+        "176/176_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260827_163621.jpg",
+        "176/176_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260829_135617.jpg",
+        "176/176_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากแยกลาดพร้าว-มุ่งหน้า_20260830_145620.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7017,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9964,
+      "review_required": true
+    },
+    {
+      "camera_id": "177",
+      "sample_count": 3,
+      "samples": [
+        "177/177_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260825_162120.jpg",
+        "177/177_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260828_080120.jpg",
+        "177/177_สะพานลอยหน้าสวนจตุจักร-ถนนพ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260830_162643.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6609,
+      "mean_lane_candidates": 3.0,
+      "sample_polygon_mean_iou": 0.9548,
+      "review_required": true
+    },
+    {
+      "camera_id": "178",
+      "sample_count": 3,
+      "samples": [
+        "178/178_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากแยกสะพานควาย-มุ่งหน้_20260825_080617.jpg",
+        "178/178_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากแยกสะพานควาย-มุ่งหน้_20260825_190115.jpg",
+        "178/178_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากแยกสะพานควาย-มุ่งหน้_20260830_094114.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6847,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.955,
+      "review_required": true
+    },
+    {
+      "camera_id": "179",
+      "sample_count": 3,
+      "samples": [
+        "179/179_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260828_164115.jpg",
+        "179/179_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260829_205115.jpg",
+        "179/179_สะพานลอยหน้า-โรงพยาบาลพญาไท_รถมาจากอนุสาวรีย์ชัยสมรภูม_20260830_155120.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7103,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9866,
+      "review_required": true
+    },
+    {
+      "camera_id": "186",
+      "sample_count": 3,
+      "samples": [
+        "186/186_โครงสร้างป้ายบอกทางขึ้นสะพ_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260825_190511.jpg",
+        "186/186_โครงสร้างป้ายบอกทางขึ้นสะพ_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260828_063510.jpg",
+        "186/186_โครงสร้างป้ายบอกทางขึ้นสะพ_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260830_200016.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7035,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9967,
+      "review_required": true
+    },
+    {
+      "camera_id": "188",
+      "sample_count": 3,
+      "samples": [
+        "188/188_สะพานลอยใกล้ซอยพระรามที่-3-ซ_รถมาจากแยก-ณ-ระนอง-มุ่งหน้าไ_20260825_192609.jpg",
+        "188/188_สะพานลอยใกล้ซอยพระรามที่-3-ซ_รถมาจากแยก-ณ-ระนอง-มุ่งหน้าไ_20260826_195108.jpg",
+        "188/188_สะพานลอยใกล้ซอยพระรามที่-3-ซ_รถมาจากแยก-ณ-ระนอง-มุ่งหน้าไ_20260829_191107.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6027,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.967,
+      "review_required": true
+    },
+    {
+      "camera_id": "194",
+      "sample_count": 3,
+      "samples": [
+        "194/194_สะพานลอยใกล้ปากซอยคอนแวนต์_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260826_193113.jpg",
+        "194/194_สะพานลอยใกล้ปากซอยคอนแวนต์_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260830_132612.jpg",
+        "194/194_สะพานลอยใกล้ปากซอยคอนแวนต์_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260831_190113.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.5281,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.7027,
+      "review_required": true
+    },
+    {
+      "camera_id": "196",
+      "sample_count": 3,
+      "samples": [
+        "196/196_สะพานลอยหน้าแมคโคร-ถนนนราธิ_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260829_080616.jpg",
+        "196/196_สะพานลอยหน้าแมคโคร-ถนนนราธิ_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260830_141617.jpg",
+        "196/196_สะพานลอยหน้าแมคโคร-ถนนนราธิ_รถมาจากแยกสาทร-นราธิวาส-มุ่ง_20260830_171117.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7172,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9976,
+      "review_required": true
+    },
+    {
+      "camera_id": "206",
+      "sample_count": 3,
+      "samples": [
+        "206/206_สะพานลอยใกล้ซอยนราธิวาสราช_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260825_101105.jpg",
+        "206/206_สะพานลอยใกล้ซอยนราธิวาสราช_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260827_130106.jpg",
+        "206/206_สะพานลอยใกล้ซอยนราธิวาสราช_รถมาจากแยกรัชดา-นราธิวาส-มุ่_20260827_180605.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6996,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9944,
+      "review_required": true
+    },
+    {
+      "camera_id": "211",
+      "sample_count": 3,
+      "samples": [
+        "211/211_สะพานลอยใกล้ซอยรัชดาภิเษก-3_รถมาจากแยกพระราม-9-มุ่งหน้าไ_20260828_171110.jpg",
+        "211/211_สะพานลอยใกล้ซอยรัชดาภิเษก-3_รถมาจากแยกพระราม-9-มุ่งหน้าไ_20260829_120107.jpg",
+        "211/211_สะพานลอยใกล้ซอยรัชดาภิเษก-3_รถมาจากแยกพระราม-9-มุ่งหน้าไ_20260831_145607.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.715,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9979,
+      "review_required": true
+    },
+    {
+      "camera_id": "212",
+      "sample_count": 3,
+      "samples": [
+        "212/212_สะพานลอยใกล้บิ๊กซีรัชดา-ถนน_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260826_191612.jpg",
+        "212/212_สะพานลอยใกล้บิ๊กซีรัชดา-ถนน_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260828_144612.jpg",
+        "212/212_สะพานลอยใกล้บิ๊กซีรัชดา-ถนน_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260830_175612.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.711,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9978,
+      "review_required": true
+    },
+    {
+      "camera_id": "215",
+      "sample_count": 3,
+      "samples": [
+        "215/215_สะพานลอยใกล้ซอยรัชดาภิเษก-7_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260827_185110.jpg",
+        "215/215_สะพานลอยใกล้ซอยรัชดาภิเษก-7_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260829_193109.jpg",
+        "215/215_สะพานลอยใกล้ซอยรัชดาภิเษก-7_รถมาจากแยกเทียมร่วมมิตร-มุ่_20260830_103109.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6758,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.972,
+      "review_required": true
+    },
+    {
+      "camera_id": "219",
+      "sample_count": 3,
+      "samples": [
+        "219/219_สะพานลอยใกล้ซอยรัชดาภิเษก-14_รถมาจากแยกรัชดา-สุทธิสาร-มุ่_20260826_173108.jpg",
+        "219/219_สะพานลอยใกล้ซอยรัชดาภิเษก-14_รถมาจากแยกรัชดา-สุทธิสาร-มุ่_20260829_084610.jpg",
+        "219/219_สะพานลอยใกล้ซอยรัชดาภิเษก-14_รถมาจากแยกรัชดา-สุทธิสาร-มุ่_20260830_081106.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6909,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9918,
+      "review_required": true
+    },
+    {
+      "camera_id": "224",
+      "sample_count": 3,
+      "samples": [
+        "224/224_TF2-JJ-V81-สะพานลอยใกล้ศาลอาญา-ถนน_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260825_075000.jpg",
+        "224/224_TF2-JJ-V81-สะพานลอยใกล้ศาลอาญา-ถนน_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260825_202501.jpg",
+        "224/224_TF2-JJ-V81-สะพานลอยใกล้ศาลอาญา-ถนน_รถมาจากแยกรัชโยธิน-มุ่งหน้า_20260828_180501.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6527,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.989,
+      "review_required": true
+    },
+    {
+      "camera_id": "225",
+      "sample_count": 3,
+      "samples": [
+        "225/225_สะพานลอยใกล้ศาลอาญา-ถนนรัชด_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260828_081112.jpg",
+        "225/225_สะพานลอยใกล้ศาลอาญา-ถนนรัชด_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260830_113615.jpg",
+        "225/225_สะพานลอยใกล้ศาลอาญา-ถนนรัชด_รถมาจากแยกรัชดา-ลาดพร้าว-มุ่_20260831_080612.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7099,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9946,
+      "review_required": true
+    },
+    {
+      "camera_id": "228",
+      "sample_count": 3,
+      "samples": [
+        "228/228_หน้า-รพ.กลาง-ถนนหลวง_รถมาจากแยกโรงพยาบาลกลาง-มุ่_20260827_153120.jpg",
+        "228/228_หน้า-รพ.กลาง-ถนนหลวง_รถมาจากแยกโรงพยาบาลกลาง-มุ่_20260830_081119.jpg",
+        "228/228_หน้า-รพ.กลาง-ถนนหลวง_รถมาจากแยกโรงพยาบาลกลาง-มุ่_20260830_201130.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7126,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9976,
+      "review_required": true
+    },
+    {
+      "camera_id": "230",
+      "sample_count": 3,
+      "samples": [
+        "230/230_ปากซอยระนอง2-ถนนพระรามที่-5_รถมาจากแยกสะพานแดง-มุ่งหน้า_20260825_121531.jpg",
+        "230/230_ปากซอยระนอง2-ถนนพระรามที่-5_รถมาจากแยกสะพานแดง-มุ่งหน้า_20260826_175032.jpg",
+        "230/230_ปากซอยระนอง2-ถนนพระรามที่-5_รถมาจากแยกสะพานแดง-มุ่งหน้า_20260830_160537.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7153,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9888,
+      "review_required": true
+    },
+    {
+      "camera_id": "233",
+      "sample_count": 3,
+      "samples": [
+        "233/233_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกราชวิถี-มุ่งหน้าไ_20260826_172013.jpg",
+        "233/233_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกราชวิถี-มุ่งหน้าไ_20260826_173013.jpg",
+        "233/233_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกราชวิถี-มุ่งหน้าไ_20260830_135513.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7026,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9962,
+      "review_required": true
+    },
+    {
+      "camera_id": "239",
+      "sample_count": 3,
+      "samples": [
+        "239/239_สะพานลอยใกล้-รร.เตรียมอุดมศึ_รถมาจากแยกปทุมวัน-มุ่งหน้าไ_20260826_082104.jpg",
+        "239/239_สะพานลอยใกล้-รร.เตรียมอุดมศึ_รถมาจากแยกปทุมวัน-มุ่งหน้าไ_20260827_160605.jpg",
+        "239/239_สะพานลอยใกล้-รร.เตรียมอุดมศึ_รถมาจากแยกปทุมวัน-มุ่งหน้าไ_20260830_122105.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7165,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9979,
+      "review_required": true
+    },
+    {
+      "camera_id": "250",
+      "sample_count": 3,
+      "samples": [
+        "250/250_สะพานลอยใกล้ซอยเพชรบุรี-38-ถน_รถมาจากแยกพร้อมพงษ์-มุ่งหน้_20260828_134607.jpg",
+        "250/250_สะพานลอยใกล้ซอยเพชรบุรี-38-ถน_รถมาจากแยกพร้อมพงษ์-มุ่งหน้_20260830_184611.jpg",
+        "250/250_สะพานลอยใกล้ซอยเพชรบุรี-38-ถน_รถมาจากแยกพร้อมพงษ์-มุ่งหน้_20260831_115107.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6804,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9454,
+      "review_required": true
+    },
+    {
+      "camera_id": "251",
+      "sample_count": 3,
+      "samples": [
+        "251/251_สะพานลอยใกล้วัดดิสหงษาราม-ถ_รถมาจากแยกใต้ด่วนเพชรบรี-มุ_20260826_171115.jpg",
+        "251/251_สะพานลอยใกล้วัดดิสหงษาราม-ถ_รถมาจากแยกใต้ด่วนเพชรบรี-มุ_20260831_125612.jpg",
+        "251/251_สะพานลอยใกล้วัดดิสหงษาราม-ถ_รถมาจากแยกใต้ด่วนเพชรบรี-มุ_20260831_200613.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7062,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9973,
+      "review_required": true
+    },
+    {
+      "camera_id": "256",
+      "sample_count": 3,
+      "samples": [
+        "256/256_สะพานลอยใกล้ซอยเพชรบุรี-27-ถน_หน้ารถมาจากแยกประตูน้ำ-มุ่ง_20260826_152108.jpg",
+        "256/256_สะพานลอยใกล้ซอยเพชรบุรี-27-ถน_หน้ารถมาจากแยกประตูน้ำ-มุ่ง_20260826_200108.jpg",
+        "256/256_สะพานลอยใกล้ซอยเพชรบุรี-27-ถน_หน้ารถมาจากแยกประตูน้ำ-มุ่ง_20260828_181608.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6671,
+      "mean_lane_candidates": 1.0,
+      "sample_polygon_mean_iou": 0.8847,
+      "review_required": true
+    },
+    {
+      "camera_id": "277",
+      "sample_count": 3,
+      "samples": [
+        "277/277_ทางแยกอ.ชัยสมรภูมิ_รถมุ่งหน้าไปแยกพญาไท_20260826_205024.jpg",
+        "277/277_ทางแยกอ.ชัยสมรภูมิ_รถมุ่งหน้าไปแยกพญาไท_20260828_125027.jpg",
+        "277/277_ทางแยกอ.ชัยสมรภูมิ_รถมุ่งหน้าไปแยกพญาไท_20260829_180523.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6502,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.944,
+      "review_required": true
+    },
+    {
+      "camera_id": "301",
+      "sample_count": 3,
+      "samples": [
+        "301/301_แยกอู่ทองนอก_รถมุ่งหน้าแยกการเรือน_20260826_100604.jpg",
+        "301/301_แยกอู่ทองนอก_รถมุ่งหน้าแยกการเรือน_20260831_150102.jpg",
+        "301/301_แยกอู่ทองนอก_รถมุ่งหน้าแยกการเรือน_20260831_173102.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6962,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9967,
+      "review_required": true
+    },
+    {
+      "camera_id": "332",
+      "sample_count": 3,
+      "samples": [
+        "332/332_แยกราชวัตร_รถมุ่งหน้าแยกพิชัย_20260826_175052.jpg",
+        "332/332_แยกราชวัตร_รถมุ่งหน้าแยกพิชัย_20260828_144052.jpg",
+        "332/332_แยกราชวัตร_รถมุ่งหน้าแยกพิชัย_20260830_105054.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6938,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9714,
+      "review_required": true
+    },
+    {
+      "camera_id": "363",
+      "sample_count": 3,
+      "samples": [
+        "363/363_แยกเขตดุสิต_แยกเขตดุสิต_20260828_081034.jpg",
+        "363/363_แยกเขตดุสิต_แยกเขตดุสิต_20260828_165034.jpg",
+        "363/363_แยกเขตดุสิต_แยกเขตดุสิต_20260830_120034.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7184,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9956,
+      "review_required": true
+    },
+    {
+      "camera_id": "370",
+      "sample_count": 3,
+      "samples": [
+        "370/370_แยกเทเวศน์_แยกเทเวศน์-รถด้านซ้ายมุ่งหน_20260825_075536.jpg",
+        "370/370_แยกเทเวศน์_แยกเทเวศน์-รถด้านซ้ายมุ่งหน_20260829_152537.jpg",
+        "370/370_แยกเทเวศน์_แยกเทเวศน์-รถด้านซ้ายมุ่งหน_20260830_173537.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7222,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 1.0,
+      "review_required": true
+    },
+    {
+      "camera_id": "371",
+      "sample_count": 3,
+      "samples": [
+        "371/371_แยกเทเวศน์_ถนนกรุงเกษม-รถฝั่งซ้ายมุ่งห_20260827_144036.jpg",
+        "371/371_แยกเทเวศน์_ถนนกรุงเกษม-รถฝั่งซ้ายมุ่งห_20260828_142538.jpg",
+        "371/371_แยกเทเวศน์_ถนนกรุงเกษม-รถฝั่งซ้ายมุ่งห_20260831_172037.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7196,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 1.0,
+      "review_required": true
+    },
+    {
+      "camera_id": "395",
+      "sample_count": 3,
+      "samples": [
+        "395/395_แยกเสาชิงช้า_แยกเสาชิงช้า_20260827_090556.jpg",
+        "395/395_แยกเสาชิงช้า_แยกเสาชิงช้า_20260828_205057.jpg",
+        "395/395_แยกเสาชิงช้า_แยกเสาชิงช้า_20260830_163104.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.5562,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.967,
+      "review_required": true
+    },
+    {
+      "camera_id": "411",
+      "sample_count": 3,
+      "samples": [
+        "411/411_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260825_111026.jpg",
+        "411/411_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260830_184526.jpg",
+        "411/411_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260830_205526.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.5131,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9545,
+      "review_required": true
+    },
+    {
+      "camera_id": "412",
+      "sample_count": 3,
+      "samples": [
+        "412/412_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260825_132527.jpg",
+        "412/412_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260825_203526.jpg",
+        "412/412_แนวถนนพระอาทิตย์-2_แนวถนนพระอาทิตย์-2_20260829_165027.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6145,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.8109,
+      "review_required": true
+    },
+    {
+      "camera_id": "413",
+      "sample_count": 3,
+      "samples": [
+        "413/413_แนวถนนตะนาว-1_แนวถนนตะนาว-1_20260826_061030.jpg",
+        "413/413_แนวถนนตะนาว-1_แนวถนนตะนาว-1_20260829_090026.jpg",
+        "413/413_แนวถนนตะนาว-1_แนวถนนตะนาว-1_20260830_100026.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7214,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9997,
+      "review_required": true
+    },
+    {
+      "camera_id": "414",
+      "sample_count": 3,
+      "samples": [
+        "414/414_บริเวณใต้สะพานพุทธ_บริเวณใต้สะพานพุทธ_20260825_085528.jpg",
+        "414/414_บริเวณใต้สะพานพุทธ_บริเวณใต้สะพานพุทธ_20260827_150529.jpg",
+        "414/414_บริเวณใต้สะพานพุทธ_บริเวณใต้สะพานพุทธ_20260829_195531.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6932,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9818,
+      "review_required": true
+    },
+    {
+      "camera_id": "432",
+      "sample_count": 3,
+      "samples": [
+        "432/432_ทางแยกสามย่าน_ทางแยกสามย่าน_20260825_170522.jpg",
+        "432/432_ทางแยกสามย่าน_ทางแยกสามย่าน_20260826_112023.jpg",
+        "432/432_ทางแยกสามย่าน_ทางแยกสามย่าน_20260828_081523.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6739,
+      "mean_lane_candidates": 1.67,
+      "sample_polygon_mean_iou": 0.9713,
+      "review_required": true
+    },
+    {
+      "camera_id": "500",
+      "sample_count": 3,
+      "samples": [
+        "500/500_ทางแยกมิตรสัมพันธ์_รถมุ่งหน้าไปแยกราชประสงค์_20260826_174519.jpg",
+        "500/500_ทางแยกมิตรสัมพันธ์_รถมุ่งหน้าไปแยกราชประสงค์_20260828_110525.jpg",
+        "500/500_ทางแยกมิตรสัมพันธ์_รถมุ่งหน้าไปแยกราชประสงค์_20260831_061523.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7046,
+      "mean_lane_candidates": 0.33,
+      "sample_polygon_mean_iou": 0.9966,
+      "review_required": true
+    },
+    {
+      "camera_id": "529",
+      "sample_count": 3,
+      "samples": [
+        "529/529_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_ถนนพุทธมณฑลสาย-2-ขาเข้า_20260825_183011.jpg",
+        "529/529_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_ถนนพุทธมณฑลสาย-2-ขาเข้า_20260826_153511.jpg",
+        "529/529_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_ถนนพุทธมณฑลสาย-2-ขาเข้า_20260828_191011.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6776,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9488,
+      "review_required": true
+    },
+    {
+      "camera_id": "542",
+      "sample_count": 3,
+      "samples": [
+        "542/542_ทางแยกหลังสวน_ทางแยกหลังสวน_20260825_193021.jpg",
+        "542/542_ทางแยกหลังสวน_ทางแยกหลังสวน_20260830_185022.jpg",
+        "542/542_ทางแยกหลังสวน_ทางแยกหลังสวน_20260831_205021.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6272,
+      "mean_lane_candidates": 1.67,
+      "sample_polygon_mean_iou": 0.9627,
+      "review_required": true
+    },
+    {
+      "camera_id": "546",
+      "sample_count": 3,
+      "samples": [
+        "546/546_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพิษณุโล_20260827_072548.jpg",
+        "546/546_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพิษณุโล_20260827_142544.jpg",
+        "546/546_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพิษณุโล_20260828_113053.jpg"
+      ],
+      "mask_quality_flag_count": 1,
+      "mean_road_mask_coverage": 0.5651,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.6979,
+      "review_required": true
+    },
+    {
+      "camera_id": "556",
+      "sample_count": 3,
+      "samples": [
+        "556/556_แยกวชิระ_แยกวชิระ_20260828_141552.jpg",
+        "556/556_แยกวชิระ_แยกวชิระ_20260830_154558.jpg",
+        "556/556_แยกวชิระ_แยกวชิระ_20260830_183552.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7057,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9956,
+      "review_required": true
+    },
+    {
+      "camera_id": "569",
+      "sample_count": 3,
+      "samples": [
+        "569/569_แยกจ.ป.ร.-1_แยกจ.ป.ร.-1_20260826_181534.jpg",
+        "569/569_แยกจ.ป.ร.-1_แยกจ.ป.ร.-1_20260828_205034.jpg",
+        "569/569_แยกจ.ป.ร.-1_แยกจ.ป.ร.-1_20260830_210034.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.5787,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9792,
+      "review_required": true
+    },
+    {
+      "camera_id": "572",
+      "sample_count": 3,
+      "samples": [
+        "572/572_ทางคู่ขนานลอยฟ้า-บรมราชชนนี(_ช่วงทางขึ้นตลิ่งชัน_20260827_175514.jpg",
+        "572/572_ทางคู่ขนานลอยฟ้า-บรมราชชนนี(_ช่วงทางขึ้นตลิ่งชัน_20260828_183514.jpg",
+        "572/572_ทางคู่ขนานลอยฟ้า-บรมราชชนนี(_ช่วงทางขึ้นตลิ่งชัน_20260831_110013.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6747,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.989,
+      "review_required": true
+    },
+    {
+      "camera_id": "576",
+      "sample_count": 3,
+      "samples": [
+        "576/576_แยกบางลำพู_แยกบางลำพู_20260828_064040.jpg",
+        "576/576_แยกบางลำพู_แยกบางลำพู_20260828_100057.jpg",
+        "576/576_แยกบางลำพู_แยกบางลำพู_20260831_093041.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.722,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9997,
+      "review_required": true
+    },
+    {
+      "camera_id": "595",
+      "sample_count": 3,
+      "samples": [
+        "595/595_แยกบ้านแขก_แยกบ้านแขก_20260829_103541.jpg",
+        "595/595_แยกบ้านแขก_แยกบ้านแขก_20260831_133544.jpg",
+        "595/595_แยกบ้านแขก_แยกบ้านแขก_20260831_161041.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7025,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9917,
+      "review_required": true
+    },
+    {
+      "camera_id": "599",
+      "sample_count": 3,
+      "samples": [
+        "599/599_แยกสุรศักดิ์_แยกสุรศักดิ์_20260827_192058.jpg",
+        "599/599_แยกสุรศักดิ์_แยกสุรศักดิ์_20260828_125607.jpg",
+        "599/599_แยกสุรศักดิ์_แยกสุรศักดิ์_20260831_063102.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.685,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9883,
+      "review_required": true
+    },
+    {
+      "camera_id": "603",
+      "sample_count": 3,
+      "samples": [
+        "603/603_BR-05-01-แยกสีลม-นราธิวาส_แยกสีลม-นราธิวาส_20260827_175501.jpg",
+        "603/603_BR-05-01-แยกสีลม-นราธิวาส_แยกสีลม-นราธิวาส_20260828_182001.jpg",
+        "603/603_BR-05-01-แยกสีลม-นราธิวาส_แยกสีลม-นราธิวาส_20260831_180501.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6709,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9615,
+      "review_required": true
+    },
+    {
+      "camera_id": "604",
+      "sample_count": 3,
+      "samples": [
+        "604/604_แยกสีลม-นราธิวาส_ท้ายรถมุ่งหน้าแยกศาลาแดง_20260825_111057.jpg",
+        "604/604_แยกสีลม-นราธิวาส_ท้ายรถมุ่งหน้าแยกศาลาแดง_20260826_091056.jpg",
+        "604/604_แยกสีลม-นราธิวาส_ท้ายรถมุ่งหน้าแยกศาลาแดง_20260831_065058.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6751,
+      "mean_lane_candidates": 2.0,
+      "sample_polygon_mean_iou": 0.9933,
+      "review_required": true
+    },
+    {
+      "camera_id": "619",
+      "sample_count": 3,
+      "samples": [
+        "619/619_ทางแยกอังรีดูนังค์_ทางแยกอังรีดูนังค์_20260827_112523.jpg",
+        "619/619_ทางแยกอังรีดูนังค์_ทางแยกอังรีดูนังค์_20260828_190524.jpg",
+        "619/619_ทางแยกอังรีดูนังค์_ทางแยกอังรีดูนังค์_20260831_103523.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.721,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9998,
+      "review_required": true
+    },
+    {
+      "camera_id": "630",
+      "sample_count": 3,
+      "samples": [
+        "630/630_แยกเกษะโกมล_แยกเกษะโกมล-ด้านถนนอำนวยสงค_20260825_154034.jpg",
+        "630/630_แยกเกษะโกมล_แยกเกษะโกมล-ด้านถนนอำนวยสงค_20260826_200532.jpg",
+        "630/630_แยกเกษะโกมล_แยกเกษะโกมล-ด้านถนนอำนวยสงค_20260831_190532.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6475,
+      "mean_lane_candidates": 1.67,
+      "sample_polygon_mean_iou": 0.9421,
+      "review_required": true
+    },
+    {
+      "camera_id": "913",
+      "sample_count": 3,
+      "samples": [
+        "913/913_TF-PP-01-แยกเอส-เอ-บี_แยกเอส-เอ-บี_20260825_101005.jpg",
+        "913/913_TF-PP-01-แยกเอส-เอ-บี_แยกเอส-เอ-บี_20260825_132005.jpg",
+        "913/913_TF-PP-01-แยกเอส-เอ-บี_แยกเอส-เอ-บี_20260826_120505.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.677,
+      "mean_lane_candidates": 1.33,
+      "sample_polygon_mean_iou": 0.9842,
+      "review_required": true
+    },
+    {
+      "camera_id": "915",
+      "sample_count": 3,
+      "samples": [
+        "915/915_TF-KS-01-วงเวียนใหญ่_วงเวียนใหญ่_20260826_110505.jpg",
+        "915/915_TF-KS-01-วงเวียนใหญ่_วงเวียนใหญ่_20260829_085505.jpg",
+        "915/915_TF-KS-01-วงเวียนใหญ่_วงเวียนใหญ่_20260829_150506.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.5895,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9879,
+      "review_required": true
+    },
+    {
+      "camera_id": "938",
+      "sample_count": 3,
+      "samples": [
+        "938/938_TF-KP-03-รามคำแหง-พระราม-9_รามคำแหง-พระราม-9_20260825_184007.jpg",
+        "938/938_TF-KP-03-รามคำแหง-พระราม-9_รามคำแหง-พระราม-9_20260829_081005.jpg",
+        "938/938_TF-KP-03-รามคำแหง-พระราม-9_รามคำแหง-พระราม-9_20260830_113506.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6982,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9938,
+      "review_required": true
+    },
+    {
+      "camera_id": "939",
+      "sample_count": 3,
+      "samples": [
+        "939/939_TF-KP-04-แยกมหาดไทย_แยกมหาดไทย_20260828_104005.jpg",
+        "939/939_TF-KP-04-แยกมหาดไทย_แยกมหาดไทย_20260830_141005.jpg",
+        "939/939_TF-KP-04-แยกมหาดไทย_แยกมหาดไทย_20260831_131005.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6427,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9921,
+      "review_required": true
+    },
+    {
+      "camera_id": "1028",
+      "sample_count": 3,
+      "samples": [
+        "1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260826_080053.jpg",
+        "1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260827_134554.jpg",
+        "1028/1028_แยกสะพานแดง_แยกสะพานแดง_20260830_162617.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7081,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9919,
+      "review_required": true
+    },
+    {
+      "camera_id": "1039",
+      "sample_count": 3,
+      "samples": [
+        "1039/1039_ใกล้สะพานนริศดำรัส-คลองมหาน_รถมุ่งหน้าไปแยกหลานหลวง_20260825_140013.jpg",
+        "1039/1039_ใกล้สะพานนริศดำรัส-คลองมหาน_รถมุ่งหน้าไปแยกหลานหลวง_20260829_172508.jpg",
+        "1039/1039_ใกล้สะพานนริศดำรัส-คลองมหาน_รถมุ่งหน้าไปแยกหลานหลวง_20260830_151010.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7129,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9969,
+      "review_required": true
+    },
+    {
+      "camera_id": "1060",
+      "sample_count": 3,
+      "samples": [
+        "1060/1060_หน้าโรงเรียนสายปัญญา-ถนนกรุ_รถมุ่งหน้าไปถนนพระรามที่1_20260827_114122.jpg",
+        "1060/1060_หน้าโรงเรียนสายปัญญา-ถนนกรุ_รถมุ่งหน้าไปถนนพระรามที่1_20260828_195623.jpg",
+        "1060/1060_หน้าโรงเรียนสายปัญญา-ถนนกรุ_รถมุ่งหน้าไปถนนพระรามที่1_20260830_064624.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6901,
+      "mean_lane_candidates": 0.33,
+      "sample_polygon_mean_iou": 0.9838,
+      "review_required": true
+    },
+    {
+      "camera_id": "1063",
+      "sample_count": 3,
+      "samples": [
+        "1063/1063_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกวัดเบญจมบพตร_20260825_094513.jpg",
+        "1063/1063_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกวัดเบญจมบพตร_20260830_104013.jpg",
+        "1063/1063_ตรงข้ามพระตำหนักจิตรลดารโห_รถมาจากแยกวัดเบญจมบพตร_20260831_140518.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7193,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9909,
+      "review_required": true
+    },
+    {
+      "camera_id": "1070",
+      "sample_count": 3,
+      "samples": [
+        "1070/1070_สะพานลอยใกล้ซอยพหลโยธิน-18-2-ถ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260826_180107.jpg",
+        "1070/1070_สะพานลอยใกล้ซอยพหลโยธิน-18-2-ถ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260827_110109.jpg",
+        "1070/1070_สะพานลอยใกล้ซอยพหลโยธิน-18-2-ถ_รถมาจากกำแพงเพชร-มุ่งหน้าไป_20260830_093607.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.72,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9996,
+      "review_required": true
+    },
+    {
+      "camera_id": "1071",
+      "sample_count": 3,
+      "samples": [
+        "1071/1071_แยกกำแพงเพชร-ด้านถนนพหลโยธิ_รถมาจากแยกลาดพร้าว_20260825_080030.jpg",
+        "1071/1071_แยกกำแพงเพชร-ด้านถนนพหลโยธิ_รถมาจากแยกลาดพร้าว_20260830_200038.jpg",
+        "1071/1071_แยกกำแพงเพชร-ด้านถนนพหลโยธิ_รถมาจากแยกลาดพร้าว_20260831_150031.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7095,
+      "mean_lane_candidates": 1.67,
+      "sample_polygon_mean_iou": 0.9952,
+      "review_required": true
+    },
+    {
+      "camera_id": "1076",
+      "sample_count": 3,
+      "samples": [
+        "1076/1076_สะพานลอยใกล้ซอยเทอดไท-21-ถนนร_รถมาจากแยกตากสิน-มุ่งหน้าไป_20260825_100104.jpg",
+        "1076/1076_สะพานลอยใกล้ซอยเทอดไท-21-ถนนร_รถมาจากแยกตากสิน-มุ่งหน้าไป_20260831_112604.jpg",
+        "1076/1076_สะพานลอยใกล้ซอยเทอดไท-21-ถนนร_รถมาจากแยกตากสิน-มุ่งหน้าไป_20260831_175105.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6589,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9761,
+      "review_required": true
+    },
+    {
+      "camera_id": "1078",
+      "sample_count": 3,
+      "samples": [
+        "1078/1078_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกคลองสาน-มุ่งหน้าไ_20260825_091117.jpg",
+        "1078/1078_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกคลองสาน-มุ่งหน้าไ_20260828_120725.jpg",
+        "1078/1078_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกคลองสาน-มุ่งหน้าไ_20260830_180617.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7178,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9972,
+      "review_required": true
+    },
+    {
+      "camera_id": "1103",
+      "sample_count": 3,
+      "samples": [
+        "1103/1103_แยกรัชดา-ราชพฤกษ์-ด้านถนนรัช_รถมาจากแยกท่าพระ_20260825_180551.jpg",
+        "1103/1103_แยกรัชดา-ราชพฤกษ์-ด้านถนนรัช_รถมาจากแยกท่าพระ_20260829_190049.jpg",
+        "1103/1103_แยกรัชดา-ราชพฤกษ์-ด้านถนนรัช_รถมาจากแยกท่าพระ_20260831_092548.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.651,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9467,
+      "review_required": true
+    },
+    {
+      "camera_id": "1112",
+      "sample_count": 3,
+      "samples": [
+        "1112/1112_แยกสุทธิสาร(ถนนวิภาวดีรังสิ_รถมาจากแยกรัชดา---สุทธิสาร_20260827_094056.jpg",
+        "1112/1112_แยกสุทธิสาร(ถนนวิภาวดีรังสิ_รถมาจากแยกรัชดา---สุทธิสาร_20260827_204059.jpg",
+        "1112/1112_แยกสุทธิสาร(ถนนวิภาวดีรังสิ_รถมาจากแยกรัชดา---สุทธิสาร_20260829_142100.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7033,
+      "mean_lane_candidates": 3.33,
+      "sample_polygon_mean_iou": 0.9836,
+      "review_required": true
+    },
+    {
+      "camera_id": "1132",
+      "sample_count": 3,
+      "samples": [
+        "1132/1132_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกเจริญนครใต้_20260826_121616.jpg",
+        "1132/1132_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกเจริญนครใต้_20260829_062117.jpg",
+        "1132/1132_สะพานลอยหน้าวัดสุวรรณ-ตรงข้_รถมาจากแยกเจริญนครใต้_20260829_115118.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7174,
+      "mean_lane_candidates": 1.33,
+      "sample_polygon_mean_iou": 0.9974,
+      "review_required": true
+    },
+    {
+      "camera_id": "1188",
+      "sample_count": 3,
+      "samples": [
+        "1188/1188_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_20260826_200011.jpg",
+        "1188/1188_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_20260829_113511.jpg",
+        "1188/1188_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา_20260831_195511.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.4882,
+      "mean_lane_candidates": 1.67,
+      "sample_polygon_mean_iou": 0.7657,
+      "review_required": true
+    },
+    {
+      "camera_id": "1195",
+      "sample_count": 3,
+      "samples": [
+        "1195/1195_แยกบุคคโล(ถนนมไหสวรรค์ขาเข้_รถมาจากถนนเจริญนคร_20260825_131542.jpg",
+        "1195/1195_แยกบุคคโล(ถนนมไหสวรรค์ขาเข้_รถมาจากถนนเจริญนคร_20260828_075541.jpg",
+        "1195/1195_แยกบุคคโล(ถนนมไหสวรรค์ขาเข้_รถมาจากถนนเจริญนคร_20260829_064544.jpg"
+      ],
+      "mask_quality_flag_count": 1,
+      "mean_road_mask_coverage": 0.597,
+      "mean_lane_candidates": 1.0,
+      "sample_polygon_mean_iou": 0.6975,
+      "review_required": true
+    },
+    {
+      "camera_id": "1361",
+      "sample_count": 3,
+      "samples": [
+        "1361/1361_หน้าธนาคารแห่งประเทศไทย-ถนน_ด้านขวารถมาจากแยกบางขุนพรห_20260825_124125.jpg",
+        "1361/1361_หน้าธนาคารแห่งประเทศไทย-ถนน_ด้านขวารถมาจากแยกบางขุนพรห_20260828_084119.jpg",
+        "1361/1361_หน้าธนาคารแห่งประเทศไทย-ถนน_ด้านขวารถมาจากแยกบางขุนพรห_20260830_065124.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7124,
+      "mean_lane_candidates": 4.0,
+      "sample_polygon_mean_iou": 0.9888,
+      "review_required": true
+    },
+    {
+      "camera_id": "1362",
+      "sample_count": 3,
+      "samples": [
+        "1362/1362_แยกสามเสน_แยกสามเสน_20260825_065056.jpg",
+        "1362/1362_แยกสามเสน_แยกสามเสน_20260826_134557.jpg",
+        "1362/1362_แยกสามเสน_แยกสามเสน_20260830_110056.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.715,
+      "mean_lane_candidates": 0.67,
+      "sample_polygon_mean_iou": 0.9981,
+      "review_required": true
+    },
+    {
+      "camera_id": "1368",
+      "sample_count": 3,
+      "samples": [
+        "1368/1368_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพระรามท_20260829_094543.jpg",
+        "1368/1368_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพระรามท_20260829_153548.jpg",
+        "1368/1368_แยกพาณิชยการ_แยกพาณิชยการ-ด้านถนนพระรามท_20260830_103546.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6875,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9871,
+      "review_required": true
+    },
+    {
+      "camera_id": "1408",
+      "sample_count": 3,
+      "samples": [
+        "1408/1408_แยกเทียมร่วมมิตร_รถมุ่งไปหน้าไปเทียมร่วมมิต_20260826_120038.jpg",
+        "1408/1408_แยกเทียมร่วมมิตร_รถมุ่งไปหน้าไปเทียมร่วมมิต_20260829_104038.jpg",
+        "1408/1408_แยกเทียมร่วมมิตร_รถมุ่งไปหน้าไปเทียมร่วมมิต_20260831_160539.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7192,
+      "mean_lane_candidates": 3.67,
+      "sample_polygon_mean_iou": 0.9993,
+      "review_required": true
+    },
+    {
+      "camera_id": "1589",
+      "sample_count": 3,
+      "samples": [
+        "1589/1589_แยกแม้นศรี_แยกแม้นศรี_20260825_163050.jpg",
+        "1589/1589_แยกแม้นศรี_แยกแม้นศรี_20260829_112551.jpg",
+        "1589/1589_แยกแม้นศรี_แยกแม้นศรี_20260830_062546.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.7106,
+      "mean_lane_candidates": 0.0,
+      "sample_polygon_mean_iou": 0.9851,
+      "review_required": true
+    },
+    {
+      "camera_id": "1804",
+      "sample_count": 3,
+      "samples": [
+        "1804/1804_ปากซอยอ่อนนุข-33_ท้ายรถมุ่งหน้าแยกสวนหลวง_20260826_070034.jpg",
+        "1804/1804_ปากซอยอ่อนนุข-33_ท้ายรถมุ่งหน้าแยกสวนหลวง_20260826_204031.jpg",
+        "1804/1804_ปากซอยอ่อนนุข-33_ท้ายรถมุ่งหน้าแยกสวนหลวง_20260827_073530.jpg"
+      ],
+      "mask_quality_flag_count": 1,
+      "mean_road_mask_coverage": 0.4838,
+      "mean_lane_candidates": 0.33,
+      "sample_polygon_mean_iou": 0.4629,
+      "review_required": true
+    },
+    {
+      "camera_id": "1815",
+      "sample_count": 3,
+      "samples": [
+        "1815/1815_แยกพระราม-9_หน้ารถมาจากแยกผังเมือง_20260825_205544.jpg",
+        "1815/1815_แยกพระราม-9_หน้ารถมาจากแยกผังเมือง_20260828_181545.jpg",
+        "1815/1815_แยกพระราม-9_หน้ารถมาจากแยกผังเมือง_20260829_084543.jpg"
+      ],
+      "mask_quality_flag_count": 0,
+      "mean_road_mask_coverage": 0.6816,
+      "mean_lane_candidates": 2.67,
+      "sample_polygon_mean_iou": 0.9945,
+      "review_required": true
+    }
+  ]
+}
