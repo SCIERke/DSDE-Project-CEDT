@@ -1,0 +1,168 @@
+{
+  "n": 100,
+  "features": [
+    "log_dist_paid_parking_m",
+    "log_n_bus_stops",
+    "log_traffic_vol",
+    "log_dist_center_km",
+    "log_n_roads",
+    "road_width_m",
+    "low_light_pct",
+    "missing_any"
+  ],
+  "imputed_for": [
+    "log_n_bus_stops",
+    "log_n_roads",
+    "road_width_m"
+  ],
+  "n_imputed_rows": 8,
+  "stop_rate": {
+    "count": 100.0,
+    "mean": 3.31,
+    "std": 3.93,
+    "min": 0.0,
+    "25%": 0.45,
+    "50%": 1.8,
+    "75%": 5.62,
+    "max": 19.58
+  },
+  "zero_rate_cameras": 17,
+  "ols": {
+    "r2": 0.1838,
+    "adj_r2": 0.1121,
+    "aic": 249.8663,
+    "coef": {
+      "log_dist_paid_parking_m": {
+        "coef": -0.2281,
+        "ci_lo": -0.4517,
+        "ci_hi": -0.0045,
+        "p": 0.0456
+      },
+      "log_n_bus_stops": {
+        "coef": -0.0212,
+        "ci_lo": -0.2234,
+        "ci_hi": 0.181,
+        "p": 0.837
+      },
+      "log_traffic_vol": {
+        "coef": 0.0631,
+        "ci_lo": -0.1746,
+        "ci_hi": 0.3008,
+        "p": 0.6029
+      },
+      "log_dist_center_km": {
+        "coef": 0.0085,
+        "ci_lo": -0.1925,
+        "ci_hi": 0.2095,
+        "p": 0.9339
+      },
+      "log_n_roads": {
+        "coef": 0.1561,
+        "ci_lo": -0.0243,
+        "ci_hi": 0.3365,
+        "p": 0.0899
+      },
+      "road_width_m": {
+        "coef": -0.056,
+        "ci_lo": -0.2791,
+        "ci_hi": 0.1671,
+        "p": 0.6229
+      },
+      "low_light_pct": {
+        "coef": 0.1615,
+        "ci_lo": -0.0216,
+        "ci_hi": 0.3447,
+        "p": 0.0838
+      },
+      "missing_any": {
+        "coef": -0.1402,
+        "ci_lo": -0.7262,
+        "ci_hi": 0.4458,
+        "p": 0.6392
+      }
+    }
+  },
+  "moran": {
+    "knn6_y": {
+      "I": 0.1225,
+      "p_sim": 0.013
+    },
+    "knn6_ols_resid": {
+      "I": -0.0343,
+      "p_sim": 0.356
+    },
+    "band_2km_y": {
+      "I": 0.1336,
+      "p_sim": 0.008
+    },
+    "band_2km_ols_resid": {
+      "I": -0.0023,
+      "p_sim": 0.415
+    },
+    "band_2km_islands": 5
+  },
+  "spatial_lag": {
+    "rho": 0.04,
+    "rho_p": 0.8109,
+    "aic": 251.8171,
+    "pseudo_r2": 0.1844
+  },
+  "spatial_error": {
+    "lambda": -0.3482,
+    "lambda_p": 0.1022,
+    "aic": 248.6522,
+    "pseudo_r2": 0.1772
+  },
+  "ols_spreg": {
+    "aic": 249.8663,
+    "lm_lag": [
+      0.0436,
+      0.8345
+    ],
+    "lm_error": [
+      0.4019,
+      0.5261
+    ],
+    "rlm_lag": [
+      4.3716,
+      0.0365
+    ],
+    "rlm_error": [
+      4.7298,
+      0.0296
+    ]
+  },
+  "cv": {
+    "ols_kfold10": {
+      "r2": 0.0351,
+      "mae_log": 0.7213,
+      "mae_rate": 2.7943
+    },
+    "ols_loo": {
+      "r2": 0.01,
+      "mae_log": 0.7308,
+      "mae_rate": 2.8365
+    },
+    "random_forest_kfold10": {
+      "r2": 0.1225,
+      "mae_log": 0.6821,
+      "mae_rate": 2.6227
+    },
+    "random_forest_loo": {
+      "r2": 0.1541,
+      "mae_log": 0.6835,
+      "mae_rate": 2.616
+    },
+    "mean_baseline_mae_rate": 2.8231
+  },
+  "rf_importance": {
+    "road_width_m": 0.231,
+    "log_dist_paid_parking_m": 0.173,
+    "low_light_pct": 0.168,
+    "log_n_roads": 0.162,
+    "log_dist_center_km": 0.127,
+    "log_n_bus_stops": 0.07,
+    "log_traffic_vol": 0.066,
+    "missing_any": 0.003
+  }
+}

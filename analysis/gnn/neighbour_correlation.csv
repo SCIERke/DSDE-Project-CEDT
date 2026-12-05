@@ -1,0 +1,6 @@
+pair_type,count,mean,median
+flow upstream->downstream,29,0.045,0.031
+"flow, lag 10 min",29,0.025,0.02
+knn neighbours,254,0.043,0.041
+random pairs,500,0.036,0.036
+same junction,26,0.085,0.049

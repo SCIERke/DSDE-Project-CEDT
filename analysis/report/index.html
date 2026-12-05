@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangkok CCTV Findings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a findings report for the team and the presentation, newspaper-graphics plain
+   IDEA a Bangkok road: asphalt, red-white no-parking kerb, yellow lane paint
+   PICTURE the whole pipeline drawn as a road with one station per step and owner; a kerb close-up explains detection
+   COLOUR white ground, asphalt ink, kerb red leads, lane yellow supports; night = asphalt ground
+   TYPE Kanit (Thai road-sign geometry) for titles + Sarabun for text
+   LAYOUT title + key figures, road diagram full width, then insight rows (text beside its chart), methods, next steps */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191d);--ink:light-dark(#1b1f24,#eef0f2);--mute:light-dark(#5b636d,#a7afb8);--line:light-dark(#dde1e5,#2e343b);--red:light-dark(#cf2a1f,#ff5a4c);--yel:#f2b705;--asph:light-dark(#2b3036,#0d0f12);--panel:light-dark(#f5f6f7,#1e2227)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Sarabun,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kanit,Sarabun,system-ui,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px)}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:14px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kerb{height:12px;background:repeating-linear-gradient(90deg,var(--red) 0 48px,#fff 48px 96px);border-block:1px solid light-dark(#c9cdd2,#000)}
+.lede{font-size:19px;max-width:62ch;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:12px;margin-top:26px}
+.fig1{border-top:3px solid var(--ink);padding-top:8px}
+.fig1 b{display:block;font:600 clamp(26px,3.4vw,38px)/1.1 Kanit,Sarabun,sans-serif;white-space:nowrap}
+.fig1.hot{border-color:var(--red)}.fig1.hot b{color:var(--red)}
+.fig1 span{color:var(--mute);font-size:14.5px}
+.scroll{overflow-x:auto}
+figure{margin:0}
+figcaption{color:var(--mute);font-size:14.5px;margin-top:10px;max-width:80ch}
+.road{background:var(--asph);color:#fff;border-radius:6px;padding:10px 0 4px}
+.road svg{display:block;min-width:900px;width:100%;height:auto}
+.owners{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:6px 18px;margin-top:14px;font-size:14.5px}
+.owners div{border-left:4px solid var(--yel);padding-left:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(18px,3vw,44px);padding:26px 0;border-top:1px solid var(--line);align-items:start}
+.row:first-of-type{border-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--red);margin-bottom:4px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:11.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;background:var(--mute);border-radius:2px}
+.bar.lead i{background:var(--red)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cols{display:flex;align-items:flex-end;gap:4px;height:170px;border-bottom:1px solid var(--ink);padding-top:22px}
+.cols div{flex:1;background:var(--mute);position:relative;border-radius:2px 2px 0 0}
+.cols div.pk{background:var(--red)}
+.cols div span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:12px;color:var(--mute);white-space:nowrap}
+.hrs{display:flex;gap:4px;font-size:12.5px;color:var(--mute)}.hrs span{flex:1;text-align:center}
+.note{font-size:14.5px;color:var(--mute)}
+.panel{background:var(--panel);border-radius:6px;padding:18px 20px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.best td{font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:18px 28px}
+.steps div{border-top:3px solid var(--yel);padding-top:10px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(19em,1fr));gap:16px}
+.apps div{border-left:4px solid var(--red);padding:2px 0 2px 14px}
+.apps div.later{border-color:var(--mute)}
+ul{margin:0;padding-left:1.2em}li{margin-bottom:6px}
+code{font-size:14px;overflow-wrap:anywhere}
+.mech svg{width:100%;height:auto;max-width:560px;display:block}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:8.5em minmax(0,1fr) 3.2em;font-size:14px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.cols div span{display:none}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Roadside stopping in Bangkok is about the kind of street, not its neighbours</h1>
+<p class="lede">From 61,319 CCTV frames of 100 cameras (25–31 Aug 2026) we found vehicles stopped at the road edge for 10–60 minutes. They happen about six times as often at old-town and commercial cameras as on outer arterials, and more near BMA paid-parking streets. Nearby cameras tell us almost nothing about each other, so models that share information between cameras (graph networks, spatial interpolation) did not beat models of each camera on its own.</p>
+<div class="figs">
+<div class="fig1"><b>61,319</b><span>frames, 100 cameras, 7 days</span></div>
+<div class="fig1"><b>289,031</b><span>vehicles detected after removing 23k double boxes</span></div>
+<div class="fig1 hot"><b>2,034</b><span>roadside-stop candidates (10–60 min, road edge)</span></div>
+<div class="fig1 hot"><b>≈ 6×</b><span>more stops at old-town / commercial cameras than outer arterials</span></div>
+</div>
+</div>
+</header>
+<div class="kerb" aria-hidden="true"></div>
+
+<section class="band">
+<div class="wrap">
+<h2>What we built: from raw frames to insight</h2>
+<figure>
+<div class="road scroll">
+<svg viewBox="0 0 1200 330" role="img" aria-label="Pipeline drawn as a road: CCTV images are cleaned, vehicles detected with YOLO, road edges drafted, distance to the kerb and stays-put measured, then models and a dashboard; a side road brings OSM and BMA context into the analysis.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f2b705"/></marker>
+</defs>
+<rect x="0" y="92" width="1200" height="72" fill="#3a4047"/>
+<rect x="0" y="88" width="1200" height="6" fill="#d9dde1"/>
+<g fill="#cf2a1f"><rect x="0" y="162" width="40" height="6"/><rect x="80" y="162" width="40" height="6"/><rect x="160" y="162" width="40" height="6"/><rect x="240" y="162" width="40" height="6"/><rect x="320" y="162" width="40" height="6"/><rect x="400" y="162" width="40" height="6"/><rect x="480" y="162" width="40" height="6"/><rect x="560" y="162" width="40" height="6"/><rect x="640" y="162" width="40" height="6"/><rect x="720" y="162" width="40" height="6"/><rect x="800" y="162" width="40" height="6"/><rect x="880" y="162" width="40" height="6"/><rect x="960" y="162" width="40" height="6"/><rect x="1040" y="162" width="40" height="6"/><rect x="1120" y="162" width="40" height="6"/></g>
+<g fill="#fff"><rect x="40" y="162" width="40" height="6"/><rect x="120" y="162" width="40" height="6"/><rect x="200" y="162" width="40" height="6"/><rect x="280" y="162" width="40" height="6"/><rect x="360" y="162" width="40" height="6"/><rect x="440" y="162" width="40" height="6"/><rect x="520" y="162" width="40" height="6"/><rect x="600" y="162" width="40" height="6"/><rect x="680" y="162" width="40" height="6"/><rect x="760" y="162" width="40" height="6"/><rect x="840" y="162" width="40" height="6"/><rect x="920" y="162" width="40" height="6"/><rect x="1000" y="162" width="40" height="6"/><rect x="1080" y="162" width="40" height="6"/><rect x="1160" y="162" width="40" height="6"/></g>
+<line x1="0" y1="128" x2="1200" y2="128" stroke="#f2b705" stroke-width="3" stroke-dasharray="22 16"/>
+<path d="M560 330 C560 250 600 200 680 164" fill="none" stroke="#3a4047" stroke-width="44"/>
+<path d="M560 330 C560 250 600 200 680 164" fill="none" stroke="#f2b705" stroke-width="2.5" stroke-dasharray="14 12"/>
+<g font-family="Sarabun, sans-serif" text-anchor="middle" fill="#fff">
+<g transform="translate(90,128)"><circle r="20" fill="#fff"/><circle r="13" fill="#2b3036"/><text y="5" font-size="14" font-weight="700">1</text>
+<text y="-68" font-size="16" font-weight="700">CCTV frames</text><text y="-50" font-size="13" fill="#c9ced4">61,319 · 100 cameras</text></g>
+<g transform="translate(290,128)"><circle r="20" fill="#fff"/><circle r="13" fill="#2b3036"/><text y="5" font-size="14" font-weight="700">2</text>
+<text y="-68" font-size="16" font-weight="700">Clean</text><text y="-50" font-size="13" fill="#c9ced4">quality flags, dark frames</text></g>
+<g transform="translate(490,128)"><circle r="20" fill="#fff"/><circle r="13" fill="#2b3036"/><text y="5" font-size="14" font-weight="700">3</text>
+<text y="-68" font-size="16" font-weight="700">Detect vehicles</text><text y="-50" font-size="13" fill="#c9ced4">YOLO11n · 312k boxes</text></g>
+<g transform="translate(690,128)"><circle r="20" fill="#fff"/><circle r="13" fill="#2b3036"/><text y="5" font-size="14" font-weight="700">4</text>
+<text y="-68" font-size="16" font-weight="700">Road edges</text><text y="-50" font-size="13" fill="#c9ced4">auto-drafted per camera</text></g>
+<g transform="translate(890,128)"><circle r="24" fill="#cf2a1f"/><circle r="15" fill="#fff"/><text y="5" font-size="14" font-weight="700" fill="#cf2a1f">5</text>
+<text y="-68" font-size="16" font-weight="700">Stopped at the kerb?</text><text y="-50" font-size="13" fill="#c9ced4">distance + stays put → 2,034</text></g>
+<g transform="translate(1090,128)"><circle r="20" fill="#fff"/><circle r="13" fill="#2b3036"/><text y="5" font-size="14" font-weight="700">6</text>
+<text y="-68" font-size="16" font-weight="700">Models + dashboard</text><text y="-50" font-size="13" fill="#c9ced4">GNN · regression · kriging</text></g>
+<g transform="translate(560,300)"><rect x="-150" y="-26" width="300" height="46" rx="5" fill="#f2b705"/><text y="-6" font-size="15" font-weight="700" fill="#1b1f24">Context data (side road)</text><text y="12" font-size="13" fill="#1b1f24">OSM roads · BMA parking, vendors, traffic</text></g>
+</g>
+<g font-family="Sarabun, sans-serif" font-size="13" fill="#f2b705">
+<text x="190" y="196" text-anchor="middle">valid frames</text>
+<text x="390" y="196" text-anchor="middle">frames</text>
+<text x="790" y="196" text-anchor="middle">boxes + edges</text>
+<text x="990" y="196" text-anchor="middle">stop rate, counts</text>
+<text x="760" y="246">camera typology (EDA)</text>
+</g>
+<line x1="740" y1="236" x2="868" y2="170" stroke="#f2b705" stroke-width="2" marker-end="url(#ar)"/>
+</svg>
+</div>
+<figcaption>Each station is one step of the pipeline; the side road is the context data from the data-engineering pipeline, which joins the analysis through the camera typology. Scroll sideways on a phone.</figcaption>
+</figure>
+<div class="owners">
+<div><b>Atom, Fem</b> · image cleaning (station 2)</div>
+<div><b>P</b> · additional source pipelines (side road)</div>
+<div><b>Pogus</b> · CV: detection and road geometry (3–4)</div>
+<div><b>Shokul</b> · EDA, kerb-stop measure, models (5–6)</div>
+<div><b>Jean</b> · Power BI dashboard and insight (6)</div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap row" style="border:0;padding:0">
+<div>
+<h2>How a “stopped at the kerb” vehicle is detected</h2>
+<p><b>1. Distance.</b> Measure from the bottom edge of the vehicle box, where the wheels are, to the road-edge line. Divide by the box width so near and far cars compare fairly: about 1 box width ≈ 1.8 m.</p>
+<p><b>2. Stays put.</b> The same box (overlap ≥ 50%) must appear in the next frame, 10 minutes later. Waiting at a light rarely lasts that long; parking does.</p>
+<p><b>3. Clean up.</b> Merge YOLO's double boxes (car + truck on one vehicle), ignore tiny or low-confidence boxes, and drop the same spot recurring on 4+ of 7 days or stays over an hour (likely static objects).</p>
+<p class="note">The data chose the distance threshold itself: a two-group mixture model split “at the edge” from “in traffic” at about 0.29 box widths (≈ 0.5 m).</p>
+</div>
+<figure class="mech">
+<svg viewBox="0 0 560 300" role="img" aria-label="A vehicle box near the kerb in three frames ten minutes apart: distance d from the wheel line to the kerb is small and the box stays in the same place, so it becomes a candidate.">
+<rect x="0" y="40" width="560" height="200" fill="#3a4047" rx="4"/>
+<rect x="0" y="222" width="560" height="10" fill="#cf2a1f"/>
+<g fill="#fff"><rect x="40" y="222" width="40" height="10"/><rect x="120" y="222" width="40" height="10"/><rect x="200" y="222" width="40" height="10"/><rect x="280" y="222" width="40" height="10"/><rect x="360" y="222" width="40" height="10"/><rect x="440" y="222" width="40" height="10"/><rect x="520" y="222" width="40" height="10"/></g>
+<line x1="0" y1="120" x2="560" y2="120" stroke="#f2b705" stroke-width="3" stroke-dasharray="20 14"/>
+<g fill="none" stroke-width="3">
+<rect x="70" y="150" width="120" height="62" stroke="#ff5a4c"/>
+<rect x="74" y="150" width="120" height="62" stroke="#ff5a4c" opacity=".55"/>
+<rect x="78" y="150" width="120" height="62" stroke="#ff5a4c" opacity=".3"/>
+<rect x="330" y="62" width="110" height="52" stroke="#9fd17a"/>
+</g>
+<line x1="130" y1="212" x2="130" y2="222" stroke="#f2b705" stroke-width="3"/>
+<g font-family="Sarabun, sans-serif" font-size="14" fill="currentColor">
+<text x="70" y="270">d = wheel line → kerb</text>
+<text x="70" y="290">small, and still there at t + 10, t + 20 min</text>
+<text x="330" y="28">moving car: gone next frame</text>
+</g>
+<text x="210" y="190" font-family="Sarabun, sans-serif" font-size="14" fill="#fff">candidate</text>
+</svg>
+<figcaption>Red: the same box in three frames 10 minutes apart, close to the red-white kerb. Green: a car driving in the lane, which is gone by the next frame.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Insights</h2>
+
+<div class="row">
+<div>
+<span class="tag">Insight 1</span>
+<h3>Old-town and commercial streets have about 6× more roadside stopping</h3>
+<p>We grouped cameras into four types from their surroundings (OSM and BMA data). The median stop rate is highest at old-town / commercial cameras (Phra Athit, Tanao, Bang Lamphu, around the Bank of Thailand) and lowest on outer arterials. The difference between types is significant (Kruskal–Wallis p = 0.002).</p>
+<p class="note">Rate = clean candidates per 100 frames, median per camera type.</p>
+</div>
+<div class="bars" id="types"></div>
+</div>
+
+<div class="row">
+<div>
+<span class="tag">Insight 2</span>
+<h3>Paid-parking streets nearby go with more stopping</h3>
+<p>Cameras closer to a BMA paid-parking street have higher stop rates (Spearman ρ = −0.35, p &lt; 0.001); closer to vendor zones and narrower roads also go with more. In a regression with all context features, paid-parking distance is the only significant one.</p>
+<p>But surroundings explain only part of it (R² = 0.18; a random forest predicts new cameras with R² ≈ 0.15). What each camera looks at matters more than where it is.</p>
+</div>
+<div class="bars" id="rho"></div>
+</div>
+
+<div class="row">
+<div>
+<span class="tag">Insight 3</span>
+<h3>Stopping, relative to traffic, peaks in the evening</h3>
+<p>Per 1,000 vehicles seen, roadside-stop candidates are lowest late morning (13 at 10:00) and highest from 17:00 to 20:00 (up to 27 at 19:00).</p>
+<p class="note">Caution: dark frames cluster after 18:00, and darker cameras have slightly higher stop rates (p = 0.08), so part of the evening rise could come from the detector in low light. 21:00 is left out (images stop at 21:01).</p>
+</div>
+<div>
+<div class="cols" id="hours"></div>
+<div class="hrs" id="hrl"></div>
+</div>
+</div>
+
+<div class="row">
+<div>
+<span class="tag">Insight 4</span>
+<h3>A forecasting model helps, but the road graph does not</h3>
+<p>We forecast vehicles per frame at all 100 cameras 10–60 minutes ahead. A GRU learned from recent counts beats the historical average by 4.7%. Adding a graph of neighbouring cameras (by distance, by traffic flow parsed from the Thai descriptions “รถมาจากแยก …”, or a graph the model learns itself) did not improve it.</p>
+<p class="note">Test days Thu 28 and Sun 31 Aug, never seen in training; mean of 3 runs (± sd).</p>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Model</th><th class="n">MAE</th><th class="n">vs average</th></tr></thead>
+<tbody id="gnn"></tbody>
+</table></div>
+</div>
+
+<div class="row">
+<div>
+<span class="tag">Insight 5</span>
+<h3>Why: nearby cameras move independently</h3>
+<p>After removing each camera's normal daily pattern, cameras linked by road or distance move together no more than random pairs. One snapshot every 10 minutes is too coarse to see traffic travel 0.5–2 km to the next camera.</p>
+<p>The same holds for level: predicting a camera's traffic or stop rate from nearby cameras (kriging, GraphSAGE) does not beat the city average once cameras at the same junction are held out together. A citywide interpolated risk map would mislead, so the dashboard shows per-camera points and camera types instead.</p>
+</div>
+<div class="bars" id="corr"></div>
+</div>
+
+<div class="row">
+<div>
+<span class="tag">Insight 6</span>
+<h3>Image darkness is a camera property, not a location property</h3>
+<p>Between 0% and 98% of a camera's frames are low-light (median 17%), and no context feature explains it. A dark camera under-counts vehicles, so counts must be checked per camera before calling a road quiet.</p>
+</div>
+<div class="panel"><p style="margin:0"><b>Data quality, overall:</b> all 61,319 images readable; 604–631 per camera; 2 cameras without OSM data; 8 without registered road width.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap">
+<h2>How we did it</h2>
+<div class="steps">
+<div><h3>EDA</h3><p>Profiled 100 cameras: missing data, distributions, map, correlations. Grouped cameras into 4 types with k-means (low silhouette 0.15: a useful grouping, not natural clusters).</p></div>
+<div><h3>Kerb-stop measure</h3><p>Python script over Pogus's YOLO export: deduplicate boxes, distance to edge per box width, frame-to-frame matching, threshold from a Gaussian mixture. Full run in under a minute.</p></div>
+<div><h3>Spatial regression</h3><p>OLS on camera stop rate, Moran's I on residuals (no leftover clustering, p = 0.36), spatial lag and error models compared by AIC: plain OLS kept.</p></div>
+<div><h3>Graph neural network</h3><p>Graph-GRU in PyTorch with 4 graph types vs GRU, historical average and persistence. Day-wise split, 3 seeds, early stopping.</p></div>
+<div><h3>Kriging</h3><p>IDW, Gaussian process, regression-kriging and GraphSAGE, scored with leave-one-out and a stricter 500 m block cross-validation.</p></div>
+<div><h3>Reproducible</h3><p>Everything is in <code>analysis/</code> on branch <code>analysis/eda</code>, one script per step with a README of results.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>What to use it for next</h2>
+<div class="apps">
+<div><h3>Patrol planning</h3><p>Rank camera × hour by stop rate so traffic police check old-town and commercial streets in the evening first, instead of patrolling evenly.</p></div>
+<div><h3>Real แดงขาว violations</h3><p>Mark the red-white kerb on each camera (about 2 minutes per camera in the Streamlit editor) and re-run: the same script then counts stops at no-parking kerbs, not just the road edge.</p></div>
+<div><h3>Live alerts on the dashboard</h3><p>Flag a vehicle that stays at a red-white kerb for 2+ frames as it happens, with the frames attached for an officer to confirm.</p></div>
+<div><h3>Parking policy</h3><p>Stopping is higher near paid-parking and vendor areas: evidence for more legal loading bays or vendor zones where demand clearly exists.</p></div>
+<div class="later"><h3>Make the graph model useful</h3><p>Sample every minute (or video), count per direction, and use the OSM road network between cameras; then traffic waves between cameras become visible.</p></div>
+<div class="later"><h3>Measure accuracy</h3><p>Hand-label about 200 boxes as parked or not to report precision and recall, and use Traffy Fondue parking complaints as extra weak labels.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap panel">
+<h3>Read before quoting these numbers</h3>
+<ul>
+<li>Stop candidates use auto-drafted road edges, not verified red-white kerbs: they are “stopped at the road edge”, not confirmed illegal parking.</li>
+<li>No human labels yet: vehicle boxes and stops are model output, and a 10-minute gap can mistake two cars in one spot for one parked car.</li>
+<li>One week (25–31 Aug 2026), 100 cameras: model differences are small and the confidence intervals wide.</li>
+<li>The flow graph covers 35 of 100 cameras because the camera descriptions in the source file are truncated.</li>
+</ul>
+</div>
+</section>
+<div class="kerb" aria-hidden="true"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const types=[["Old town / commercial",4.07,1],["Signalised junction",2.82,0],["Wide inner arterial",0.82,0],["Outer arterial",0.65,0]];
+$("types").innerHTML=types.map(([n,v,l])=>`<div class="bar${l?" lead":""}"><span>${n}</span><i style="width:${v/4.07*100}%"></i><em>${v.toFixed(2)}</em></div>`).join("");
+const rho=[["Distance to paid parking",-0.35,1],["Road width",-0.29,0],["Distance to vendor zone",-0.27,0],["Traffic volume (BMA)",0.23,0],["Bus stops nearby",0.21,0]];
+$("rho").innerHTML=`<p class="note" style="margin:0">Spearman correlation with stop rate (all p &lt; 0.05); negative = closer means more stopping</p>`+rho.map(([n,v,l])=>`<div class="bar${l?" lead":""}"><span>${n}</span><i style="width:${Math.abs(v)/0.35*100}%"></i><em>${v>0?"+":"−"}${Math.abs(v).toFixed(2)}</em></div>`).join("");
+const hours=[[6,21.7],[7,20.0],[8,17.4],[9,17.1],[10,13.1],[11,17.1],[12,18.8],[13,20.9],[14,19.5],[15,18.6],[16,20.0],[17,25.2],[18,21.7],[19,27.3],[20,26.3]];
+const mx=27.3;
+$("hours").innerHTML=hours.map(([h,v])=>`<div class="${v>=25?"pk":""}" style="height:${v/mx*100}%" title="${h}:00 · ${v} per 1,000 vehicles"><span>${Math.round(v)}</span></div>`).join("");
+$("hrl").innerHTML=hours.map(([h])=>`<span>${h%2===0?h:""}</span>`).join("");
+const gnn=[["Historical average","1.934",""],["Last value (persistence)","2.018","+4.4%"],["GRU, no graph","1.843 ± 0.003","−4.7%",1],["Graph: learned","1.853 ± 0.011","−4.2%"],["Graph: nearest cameras","1.854 ± 0.016","−4.1%"],["Graph: traffic flow","1.860 ± 0.010","−3.8%"],["Graph: nearest + flow","1.869 ± 0.005","−3.3%"]];
+$("gnn").innerHTML=gnn.map(([n,m,d,b])=>`<tr class="${b?"best":""}"><td>${n}</td><td class="n">${m}</td><td class="n">${d||"—"}</td></tr>`).join("");
+const corr=[["Same junction",0.085,1],["Flow: upstream → downstream",0.045,0],["Nearest cameras",0.043,0],["Random pairs",0.036,0],["Flow, 10 min later",0.025,0]];
+$("corr").innerHTML=`<p class="note" style="margin:0">Mean correlation of traffic after removing the daily pattern (1 = move together)</p>`+corr.map(([n,v,l])=>`<div class="bar${l?" lead":""}"><span>${n}</span><i style="width:${v/0.1*100}%"></i><em>${v.toFixed(3)}</em></div>`).join("");
+}
+</script>
+</body>
+</html>
