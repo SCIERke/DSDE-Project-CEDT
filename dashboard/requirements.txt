@@ -1,0 +1,6 @@
+streamlit>=1.45
+pydeck>=0.9
+pandas>=2.2
+altair>=5.4
+numpy>=1.26
+pillow>=10

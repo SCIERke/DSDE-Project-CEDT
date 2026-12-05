@@ -1,0 +1,63 @@
+{
+  "thresholds": {
+    "grey_fill_frac": 0.03,
+    "frozen_hamming": 3,
+    "frozen_mad": 0.5,
+    "dark_rel_brightness": 0.6
+  },
+  "images_on_disk": 61319,
+  "valid_in": 60771,
+  "valid_out": 60192,
+  "rejected_out": 1127,
+  "rejected_by_reason": {
+    "frozen": 554,
+    "low_contrast": 515,
+    "bad_size": 33,
+    "corrupted": 25
+  },
+  "new_rejects_by_camera": {
+    "corrupted": {
+      "169": 20,
+      "206": 5
+    },
+    "frozen": {
+      "150": 124,
+      "938": 98,
+      "206": 95,
+      "939": 95,
+      "395": 72,
+      "1132": 6,
+      "158": 6,
+      "1078": 6,
+      "595": 6,
+      "1195": 5,
+      "188": 5,
+      "26": 5,
+      "576": 5,
+      "1804": 4,
+      "194": 4,
+      "32": 4,
+      "36": 4,
+      "1103": 4,
+      "556": 3,
+      "1076": 3
+    }
+  },
+  "light_condition_counts": {
+    "day": 47608,
+    "night": 9347,
+    "twilight": 3237
+  },
+  "is_dark_orig_vs_new": {
+    "orig_true": 396,
+    "new_true": 9363
+  },
+  "cctv_info_checks": {
+    "duplicate_camera_id": [],
+    "null_required_fields": [],
+    "null_location_detail_en": [],
+    "outside_bangkok_bbox": [],
+    "image_count_mismatch": [],
+    "camera_without_info": []
+  }
+}
