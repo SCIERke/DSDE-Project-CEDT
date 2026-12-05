@@ -4,7 +4,7 @@
   "samples_per_camera": 3,
   "camera_count": 100,
   "sample_frame_count": 300,
-  "method_note": "OpenCV low-chroma road-surface proposal and line-marking candidates; not human-verified, not a legal-zone map.",
+  "method_note": "OpenCV low-chroma road-surface proposal; collinear lane-marking fragments are merged and extended within the estimated road area. Not human-verified, not a legal-zone map.",
   "visual_review_note": "All three sampled contact sheets were inspected. Some overlays include false lane candidates and road-boundary spill onto sidewalks/intersections; treat every camera result as a starting point for manual correction, not accepted ground truth.",
   "cameras": [
     {
@@ -17,7 +17,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7124,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.983,
       "review_required": true
     },
@@ -45,7 +45,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.716,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 1.33,
       "sample_polygon_mean_iou": 0.998,
       "review_required": true
     },
@@ -59,7 +59,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.713,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9971,
       "review_required": true
     },
@@ -87,7 +87,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6598,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.988,
       "review_required": true
     },
@@ -115,7 +115,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7077,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9913,
       "review_required": true
     },
@@ -143,7 +143,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7079,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 1.33,
       "sample_polygon_mean_iou": 0.9964,
       "review_required": true
     },
@@ -157,7 +157,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6868,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 2.0,
       "sample_polygon_mean_iou": 0.9931,
       "review_required": true
     },
@@ -213,7 +213,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6873,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9945,
       "review_required": true
     },
@@ -241,7 +241,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7094,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9966,
       "review_required": true
     },
@@ -255,7 +255,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.721,
-      "mean_lane_candidates": 0.67,
+      "mean_lane_candidates": 0.33,
       "sample_polygon_mean_iou": 0.9997,
       "review_required": true
     },
@@ -269,7 +269,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7177,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.9985,
       "review_required": true
     },
@@ -297,7 +297,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.692,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 2.0,
       "sample_polygon_mean_iou": 0.9894,
       "review_required": true
     },
@@ -311,7 +311,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6878,
-      "mean_lane_candidates": 3.0,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9808,
       "review_required": true
     },
@@ -325,7 +325,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6714,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 2.0,
       "sample_polygon_mean_iou": 0.8991,
       "review_required": true
     },
@@ -339,7 +339,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6642,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9951,
       "review_required": true
     },
@@ -353,7 +353,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6521,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9415,
       "review_required": true
     },
@@ -367,7 +367,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6801,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.9884,
       "review_required": true
     },
@@ -381,7 +381,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6863,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9872,
       "review_required": true
     },
@@ -395,7 +395,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7105,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9981,
       "review_required": true
     },
@@ -409,7 +409,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7017,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.9964,
       "review_required": true
     },
@@ -423,7 +423,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6609,
-      "mean_lane_candidates": 3.0,
+      "mean_lane_candidates": 1.67,
       "sample_polygon_mean_iou": 0.9548,
       "review_required": true
     },
@@ -437,7 +437,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6847,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 2.0,
       "sample_polygon_mean_iou": 0.955,
       "review_required": true
     },
@@ -479,7 +479,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6027,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.967,
       "review_required": true
     },
@@ -507,7 +507,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7172,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 1.67,
       "sample_polygon_mean_iou": 0.9976,
       "review_required": true
     },
@@ -521,7 +521,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6996,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9944,
       "review_required": true
     },
@@ -535,7 +535,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.715,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9979,
       "review_required": true
     },
@@ -563,7 +563,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6758,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.972,
       "review_required": true
     },
@@ -633,7 +633,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7153,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9888,
       "review_required": true
     },
@@ -661,7 +661,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7165,
-      "mean_lane_candidates": 0.67,
+      "mean_lane_candidates": 0.33,
       "sample_polygon_mean_iou": 0.9979,
       "review_required": true
     },
@@ -675,7 +675,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6804,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9454,
       "review_required": true
     },
@@ -689,7 +689,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7062,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9973,
       "review_required": true
     },
@@ -703,7 +703,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6671,
-      "mean_lane_candidates": 1.0,
+      "mean_lane_candidates": 0.67,
       "sample_polygon_mean_iou": 0.8847,
       "review_required": true
     },
@@ -871,7 +871,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6739,
-      "mean_lane_candidates": 1.67,
+      "mean_lane_candidates": 1.0,
       "sample_polygon_mean_iou": 0.9713,
       "review_required": true
     },
@@ -899,7 +899,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6776,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 2.67,
       "sample_polygon_mean_iou": 0.9488,
       "review_required": true
     },
@@ -969,7 +969,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6747,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.989,
       "review_required": true
     },
@@ -1039,7 +1039,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6751,
-      "mean_lane_candidates": 2.0,
+      "mean_lane_candidates": 1.67,
       "sample_polygon_mean_iou": 0.9933,
       "review_required": true
     },
@@ -1123,7 +1123,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6427,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.9921,
       "review_required": true
     },
@@ -1179,7 +1179,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7193,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 2.33,
       "sample_polygon_mean_iou": 0.9909,
       "review_required": true
     },
@@ -1193,7 +1193,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.72,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 2.0,
       "sample_polygon_mean_iou": 0.9996,
       "review_required": true
     },
@@ -1207,7 +1207,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7095,
-      "mean_lane_candidates": 1.67,
+      "mean_lane_candidates": 1.33,
       "sample_polygon_mean_iou": 0.9952,
       "review_required": true
     },
@@ -1221,7 +1221,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6589,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9761,
       "review_required": true
     },
@@ -1249,7 +1249,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.651,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 3.33,
       "sample_polygon_mean_iou": 0.9467,
       "review_required": true
     },
@@ -1263,7 +1263,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7033,
-      "mean_lane_candidates": 3.33,
+      "mean_lane_candidates": 3.0,
       "sample_polygon_mean_iou": 0.9836,
       "review_required": true
     },
@@ -1277,7 +1277,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7174,
-      "mean_lane_candidates": 1.33,
+      "mean_lane_candidates": 1.0,
       "sample_polygon_mean_iou": 0.9974,
       "review_required": true
     },
@@ -1291,7 +1291,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.4882,
-      "mean_lane_candidates": 1.67,
+      "mean_lane_candidates": 1.33,
       "sample_polygon_mean_iou": 0.7657,
       "review_required": true
     },
@@ -1305,7 +1305,7 @@
       ],
       "mask_quality_flag_count": 1,
       "mean_road_mask_coverage": 0.597,
-      "mean_lane_candidates": 1.0,
+      "mean_lane_candidates": 0.67,
       "sample_polygon_mean_iou": 0.6975,
       "review_required": true
     },
@@ -1319,7 +1319,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7124,
-      "mean_lane_candidates": 4.0,
+      "mean_lane_candidates": 3.67,
       "sample_polygon_mean_iou": 0.9888,
       "review_required": true
     },
@@ -1333,7 +1333,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.715,
-      "mean_lane_candidates": 0.67,
+      "mean_lane_candidates": 0.33,
       "sample_polygon_mean_iou": 0.9981,
       "review_required": true
     },
@@ -1347,7 +1347,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.6875,
-      "mean_lane_candidates": 2.67,
+      "mean_lane_candidates": 2.33,
       "sample_polygon_mean_iou": 0.9871,
       "review_required": true
     },
@@ -1361,7 +1361,7 @@
       ],
       "mask_quality_flag_count": 0,
       "mean_road_mask_coverage": 0.7192,
-      "mean_lane_candidates": 3.67,
+      "mean_lane_candidates": 1.33,
       "sample_polygon_mean_iou": 0.9993,
       "review_required": true
     },

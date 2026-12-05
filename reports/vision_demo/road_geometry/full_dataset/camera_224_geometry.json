@@ -530,60 +530,68 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.16761,
-          0.97569
-        ],
-        [
-          0.35227,
-          0.44444
-        ]
-      ],
-      "confidence": "low"
-    },
-    {
-      "name": "lane_marking_candidate",
-      "points": [
-        [
-          0.20739,
-          0.90972
-        ],
-        [
-          0.34375,
-          0.51389
-        ]
-      ],
-      "confidence": "low"
-    },
-    {
-      "name": "lane_marking_candidate",
-      "points": [
-        [
-          0.68182,
-          0.3125
-        ],
-        [
-          0.84375,
-          0.67014
-        ]
-      ],
-      "confidence": "low"
-    },
-    {
-      "name": "lane_marking_candidate",
-      "points": [
-        [
-          0.47159,
+          0.96181,
           0.27778
         ],
         [
-          0.49148,
-          0.52431
+          0.85318,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 2,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
+    },
+    {
+      "name": "lane_marking_candidate_connected",
+      "points": [
+        [
+          0.67006,
+          0.27778
+        ],
+        [
+          0.93649,
+          0.99653
+        ]
+      ],
+      "source_segment_count": 3,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
+    },
+    {
+      "name": "lane_marking_candidate_connected",
+      "points": [
+        [
+          0.55587,
+          0.27778
+        ],
+        [
+          0.48459,
+          0.99653
+        ]
+      ],
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
+    },
+    {
+      "name": "lane_marking_candidate_connected",
+      "points": [
+        [
+          0.41572,
+          0.30556
+        ],
+        [
+          0.16531,
+          0.99653
+        ]
+      ],
+      "source_segment_count": 4,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

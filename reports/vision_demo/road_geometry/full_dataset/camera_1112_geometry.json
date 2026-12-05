@@ -530,60 +530,68 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.51136,
-          0.99306
+          0.76123,
+          0.27778
         ],
         [
-          0.75568,
-          0.28472
+          0.51618,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 4,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.62784,
-          0.68403
+          0.84932,
+          0.27778
         ],
         [
-          0.75852,
-          0.28819
+          0.86108,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.59375,
-          0.52431
+          0.70071,
+          0.27778
         ],
         [
-          0.69318,
-          0.29514
+          0.38886,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.89489,
-          0.61806
+          0.89025,
+          0.27778
         ],
         [
-          0.89773,
-          0.82639
+          0.90005,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

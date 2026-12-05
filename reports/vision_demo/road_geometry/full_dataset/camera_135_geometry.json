@@ -530,60 +530,68 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.19886,
-          0.98611
+          0.43308,
+          0.27778
         ],
         [
-          0.42045,
-          0.31597
+          0.19542,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
+        [
+          0.51136,
+          0.27778
+        ],
+        [
+          0.51136,
+          0.99653
+        ]
+      ],
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
+    },
+    {
+      "name": "lane_marking_candidate_connected",
+      "points": [
+        [
+          0.39172,
+          0.27778
+        ],
         [
           0.1733,
           0.99653
-        ],
-        [
-          0.24716,
-          0.75347
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.51136,
-          0.96875
+          0.45739,
+          0.27778
         ],
         [
-          0.51136,
-          0.75
+          0.688,
+          0.99653
         ]
       ],
-      "confidence": "low"
-    },
-    {
-      "name": "lane_marking_candidate",
-      "points": [
-        [
-          0.62784,
-          0.80903
-        ],
-        [
-          0.68466,
-          0.98611
-        ]
-      ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

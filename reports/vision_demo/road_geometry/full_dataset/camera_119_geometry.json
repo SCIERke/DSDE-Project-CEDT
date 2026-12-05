@@ -530,18 +530,20 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.41193,
-          0.74306
+          0.23095,
+          0.27778
         ],
         [
-          0.49432,
-          0.95486
+          0.4511,
+          0.84375
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

@@ -530,60 +530,52 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.55966,
-          0.99653
+          0.8298,
+          0.27778
         ],
         [
-          0.74716,
-          0.50347
+          0.55715,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 4,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.80114,
-          0.99653
+          0.86916,
+          0.27778
         ],
         [
-          0.83523,
-          0.64931
+          0.80489,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 3,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.80682,
+          0.8054,
+          0.27778
+        ],
+        [
+          0.95241,
           0.99653
-        ],
-        [
-          0.83523,
-          0.73264
         ]
       ],
-      "confidence": "low"
-    },
-    {
-      "name": "lane_marking_candidate",
-      "points": [
-        [
-          0.90057,
-          0.74306
-        ],
-        [
-          0.94886,
-          0.97917
-        ]
-      ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

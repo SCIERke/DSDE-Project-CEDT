@@ -530,60 +530,68 @@
   ],
   "lane_lines": [
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.39489,
-          0.65972
+          0.27251,
+          0.27778
         ],
         [
-          0.50568,
+          0.3087,
           0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.40909,
-          0.67361
+          0.31219,
+          0.39931
         ],
         [
-          0.52273,
+          0.51757,
           0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 3,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.41477,
-          0.68403
+          0.31534,
+          0.39931
         ],
         [
-          0.52273,
-          0.99306
+          0.4525,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 1,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     },
     {
-      "name": "lane_marking_candidate",
+      "name": "lane_marking_candidate_connected",
       "points": [
         [
-          0.16477,
-          0.99306
+          0.19951,
+          0.45833
         ],
         [
-          0.20455,
-          0.72917
+          0.22585,
+          0.99653
         ]
       ],
-      "confidence": "low"
+      "source_segment_count": 2,
+      "confidence": "low",
+      "continuity": "merged_and_extended_within_estimated_road_area"
     }
   ],
   "road_segmentation_method": "low_chroma_bottom_component",

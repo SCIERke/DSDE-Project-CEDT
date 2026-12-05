@@ -6,7 +6,7 @@ import pytest
 from vision import batch_analyze
 from vision.batch_analyze import select_images
 from vision.export_annotations import export_dataset
-from vision.annotate_camera_geometry import annotate, sample_frames
+from vision.annotate_camera_geometry import annotate, sample_frames, _connect_lane_segments
 
 
 def test_select_images_evenly_spaced_and_deterministic(tmp_path: Path):
@@ -122,4 +122,17 @@ def test_geometry_annotation_is_normalized_and_explicitly_unverified(tmp_path: P
     assert overlay.shape == image.shape
     for x, y in geometry["road_polygon"]:
         assert 0 <= x <= 1 and 0 <= y <= 1
+
+
+def test_lane_fragments_are_joined_and_extended_through_road():
+    import numpy as np
+
+    road = np.zeros((200, 120), dtype=np.uint8)
+    road[20:181, 30:91] = 1
+    lines = _connect_lane_segments([[60, 50, 61, 80], [62, 110, 63, 130]], road)
+    assert len(lines) == 1
+    assert lines[0]["source_segment_count"] == 2
+    assert lines[0]["continuity"] == "merged_and_extended_within_estimated_road_area"
+    assert lines[0]["points"][0][1] <= .12
+    assert lines[0]["points"][1][1] >= .88
 

@@ -57,7 +57,7 @@ PYTHONPATH=src python src/vision/annotate_camera_geometry.py \
   --samples-per-camera 3 --seed 20261205
 ```
 
-The output contains one draft geometry JSON per camera, 300 per-frame sample annotations and overlays, three contact sheets, and a sample-review report. Yellow tint is the estimated road area, magenta lines are road-edge candidates, and blue lines are lane-marking candidates. This uses OpenCV color/edge heuristics rather than a trained road-segmentation model. All results are low-confidence and unverified; sampled visual review found false lane candidates and edge spill onto sidewalks/intersections. Correct each camera's geometry manually before using it in a violation or parking decision.
+The output contains one draft geometry JSON per camera, 300 per-frame sample annotations and overlays, three contact sheets, and a sample-review report. Yellow tint is the estimated road area, magenta lines are road-edge candidates, and blue lines are lane-marking candidates. Collinear dashed-line fragments are joined and extended across the estimated road region to make candidates continuous. This uses OpenCV color/edge heuristics rather than a trained road-segmentation model. All results are low-confidence and unverified; sampled visual review found false lane candidates and edge spill onto sidewalks/intersections. Correct each camera's geometry manually before using it in a violation or parking decision.
 
 ## Model and output semantics
 

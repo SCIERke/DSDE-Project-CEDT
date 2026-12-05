@@ -96,7 +96,7 @@ def _lane_candidates(image: np.ndarray, road_mask: np.ndarray) -> list[dict]:
                             minLineLength=max(40, w // 7), maxLineGap=max(6, w // 45))
     if lines is None:
         return []
-    candidates = []
+    segments = []
     for raw in np.asarray(lines).reshape(-1, 4):
         x1, y1, x2, y2 = map(int, raw)
         length = np.hypot(x2 - x1, y2 - y1)
@@ -104,14 +104,69 @@ def _lane_candidates(image: np.ndarray, road_mask: np.ndarray) -> list[dict]:
         # horizon. Reject short car edges and transverse crosswalk stripes.
         if length < w * .12 or abs(y2 - y1) < 1.5 * abs(x2 - x1):
             continue
-        candidates.append({
-            "name": "lane_marking_candidate",
-            "points": [[round(x1 / w, 5), round(y1 / h, 5)], [round(x2 / w, 5), round(y2 / h, 5)]],
+        segments.append([x1, y1, x2, y2])
+    return _connect_lane_segments(segments, road_mask)
+
+
+def _connect_lane_segments(segments: list[list[int]], road_mask: np.ndarray) -> list[dict]:
+    """Merge collinear dashed-mark fragments and extend them through road ROI."""
+    h, w = road_mask.shape
+    groups: list[dict] = []
+    for x1, y1, x2, y2 in segments:
+        if y2 < y1:
+            x1, x2, y1, y2 = x2, x1, y2, y1
+        dy = y2 - y1
+        if dy <= 0:
+            continue
+        slope = (x2 - x1) / dy
+        intercept = x1 - slope * y1
+        match = next((g for g in groups if abs(g["slope"] - slope) <= .18 and
+                      abs(g["intercept"] - intercept) <= max(9, w * .035)), None)
+        if match is None:
+            match = {"slope": slope, "intercept": intercept, "segments": []}
+            groups.append(match)
+        match["segments"].append((x1, y1, x2, y2))
+        vals = np.array([[x, y] for a, b, c, d in match["segments"] for x, y in ((a, b), (c, d))], dtype=float)
+        fit = np.polyfit(vals[:, 1], vals[:, 0], 1)
+        match["slope"], match["intercept"] = map(float, fit)
+
+    output = []
+    for group in groups:
+        points = [(x, y) for x1, y1, x2, y2 in group["segments"] for x, y in ((x1, y1), (x2, y2))]
+        observed_y = [y for _, y in points]
+        lo_seen, hi_seen = min(observed_y), max(observed_y)
+        slope, intercept = group["slope"], group["intercept"]
+        valid = []
+        for y in range(h):
+            x = int(round(slope * y + intercept))
+            valid.append(0 <= x < w and bool(road_mask[y, max(0, x - 2):min(w, x + 3)].any()))
+        # Select the contiguous road-mask run containing the observed support,
+        # so detected dashes become one continuous end-to-end lane candidate.
+        runs = []
+        start = None
+        for y, ok in enumerate(valid + [False]):
+            if ok and start is None:
+                start = y
+            elif not ok and start is not None:
+                runs.append((start, y - 1))
+                start = None
+        choices = [run for run in runs if run[0] <= hi_seen and run[1] >= lo_seen]
+        if choices:
+            top, bottom = max(choices, key=lambda r: min(r[1], hi_seen) - max(r[0], lo_seen))
+        else:
+            top, bottom = lo_seen, hi_seen
+        x_top = float(np.clip(slope * top + intercept, 0, w - 1))
+        x_bottom = float(np.clip(slope * bottom + intercept, 0, w - 1))
+        output.append({
+            "name": "lane_marking_candidate_connected",
+            "points": [[round(x_top / w, 5), round(top / h, 5)],
+                       [round(x_bottom / w, 5), round(bottom / h, 5)]],
+            "source_segment_count": len(group["segments"]),
             "confidence": "low",
+            "continuity": "merged_and_extended_within_estimated_road_area",
         })
-    candidates.sort(key=lambda x: abs(x["points"][0][1] - x["points"][1][1]), reverse=True)
-    # Keep only a bounded, deterministic set for human review.
-    return candidates[:4]
+    output.sort(key=lambda line: abs(line["points"][1][1] - line["points"][0][1]), reverse=True)
+    return output[:4]
 
 
 def annotate(image: np.ndarray) -> tuple[dict, np.ndarray]:
@@ -238,7 +293,7 @@ def main() -> None:
         "status": "draft_auto_needs_human_review", "seed": args.seed,
         "samples_per_camera": args.samples_per_camera,
         "camera_count": len(cameras), "sample_frame_count": sum(r["sample_count"] for r in report),
-        "method_note": "OpenCV low-chroma road-surface proposal and line-marking candidates; not human-verified, not a legal-zone map.",
+        "method_note": "OpenCV low-chroma road-surface proposal; collinear lane-marking fragments are merged and extended within the estimated road area. Not human-verified, not a legal-zone map.",
         "visual_review_note": "All three sampled contact sheets were inspected. Some overlays include false lane candidates and road-boundary spill onto sidewalks/intersections; treat every camera result as a starting point for manual correction, not accepted ground truth.",
         "cameras": report,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
