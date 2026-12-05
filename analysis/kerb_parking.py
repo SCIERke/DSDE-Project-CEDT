@@ -1,7 +1,8 @@
 """Red-white kerb (ขาวแดง) parking candidates from CV detections.
 
 Inputs (formats written by src/vision/analyze.py on the vision branch):
-  --detections DIR   *_detections.json, one per image: width, height, quality_flags,
+  --detections PATH  vehicle_annotations.jsonl (full export), or a folder of
+                     *_detections.json, one per image: width, height, quality_flags,
                      detections[{class, bbox_xyxy, confidence, ...}]. Searched recursively.
   --geometry DIR     camera_<id>_geometry.json, coordinates normalised to [0, 1]:
                        curb_lines        [{name, points}]   kerb / road edge polylines
@@ -54,11 +55,27 @@ def parse_name(stem):
     return m["cam"], pd.to_datetime(m["date"] + m["time"], format="%Y%m%d%H%M%S")
 
 
+def _records(root):
+    """Yield (record, fallback_name) from a .jsonl export or a folder of *_detections.json."""
+    root = Path(root)
+    if root.is_file():  # vehicle_annotations.jsonl from src/vision/export_annotations.py
+        with root.open(encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    yield json.loads(line), root.name
+    else:
+        for f in sorted(root.rglob("*_detections.json")):
+            yield json.loads(f.read_text(encoding="utf-8")), f.name
+
+
 def load_detections(root):
     rows = []
-    for f in sorted(Path(root).rglob("*_detections.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
-        cam, ts = parse_name(Path(d.get("image", f.name)).stem)
+    for d, fname in _records(root):
+        if d.get("status", "ok") != "ok":
+            continue
+        cam, ts = parse_name(Path(d.get("image", fname)).stem)
+        cam = str(d.get("camera_id") or cam)
+        f = Path(d.get("image", fname))
         frame = {"camera_id": cam, "time": ts, "frame": Path(d.get("image", f.name)).name,
                  "img_w": d["width"], "img_h": d["height"],
                  "is_dark": "low_light_review" in d.get("quality_flags", [])}
@@ -75,15 +92,19 @@ def load_detections(root):
     return df
 
 
-def load_geometry(root):
-    """camera_id -> {"red_white": [polyline...], "plain": [...], "zones": [polygon...]}, normalised."""
+def load_geometry(root, any_kerb=False):
+    """camera_id -> {"red_white": [polyline...], "plain": [...], "zones": [polygon...]}, normalised.
+
+    any_kerb=True treats every kerb / road-boundary line as the target ("red_white" slot). Use it
+    while no red-white kerbs are marked: the result is then "stopped near the road edge".
+    """
     geo = {}
     for f in sorted(Path(root).glob("camera_*_geometry.json")):
         g = json.loads(f.read_text(encoding="utf-8"))
         cam = str(g.get("camera_id") or f.stem.split("_")[1])
         entry = {"red_white": [], "plain": [], "zones": [], "status": g.get("status", "unverified")}
         for line in g.get("curb_lines", []):
-            kind = "red_white" if re.search(r"red[_-]?white", line["name"], re.I) else "plain"
+            kind = "red_white" if any_kerb or re.search(r"red[_-]?white", line["name"], re.I) else "plain"
             entry[kind].append(np.asarray(line["points"], float))
         for z in g.get("restricted_zones", []):
             poly = np.asarray(z["polygon"], float)
@@ -131,22 +152,49 @@ def point_in_poly(pt, poly):
     return inside
 
 
+def _pt_seg_v(P, A, B):
+    """Distances from points P (N,2) to segments A-B (M,2) -> (N,M)."""
+    AB = B - A
+    AP = P[:, None, :] - A[None]
+    t = np.clip((AP * AB[None]).sum(-1) / np.maximum((AB * AB).sum(-1), 1e-12)[None], 0, 1)
+    return np.linalg.norm(AP - t[..., None] * AB[None], axis=-1)
+
+
+def seg_polylines_dist_v(P1, P2, lines):
+    """Distance from each segment P1[i]-P2[i] to the nearest segment of any polyline -> (N,)."""
+    A = np.vstack([l[:-1] for l in lines])
+    B = np.vstack([l[1:] for l in lines])
+    d = np.minimum.reduce([_pt_seg_v(P1, A, B), _pt_seg_v(P2, A, B),
+                           _pt_seg_v(A, P1, P2).T, _pt_seg_v(B, P1, P2).T])
+
+    def cross(o, a, b):
+        return (a[..., 0] - o[..., 0]) * (b[..., 1] - o[..., 1]) - (a[..., 1] - o[..., 1]) * (b[..., 0] - o[..., 0])
+    p1, p2, a, b = P1[:, None], P2[:, None], A[None], B[None]
+    hit = (cross(a, b, p1) * cross(a, b, p2) < 0) & (cross(p1, p2, a) * cross(p1, p2, b) < 0)
+    d[hit] = 0.0
+    return d.min(axis=1)
+
+
 def add_kerb_distance(boxes, geo):
     out = boxes.copy()
     for col in ("rw_dist_px", "plain_dist_px"):
         out[col] = np.nan
     out["in_zone"] = False
-    for i, r in out[out["class"].notna()].iterrows():
-        g = geo.get(str(r["camera_id"]))
+    veh = out[out["class"].notna()]
+    for (cam, w, h), grp in veh.groupby(["camera_id", "img_w", "img_h"]):
+        g = geo.get(str(cam))
         if not g:
             continue
-        scale = np.array([r["img_w"], r["img_h"]], float)
-        p1, p2 = np.array([r["x1"], r["y2"]], float), np.array([r["x2"], r["y2"]], float)
+        scale = np.array([w, h], float)
+        P1 = grp[["x1", "y2"]].to_numpy(float)
+        P2 = grp[["x2", "y2"]].to_numpy(float)
         for kind, col in (("red_white", "rw_dist_px"), ("plain", "plain_dist_px")):
             if g[kind]:
-                out.at[i, col] = min(seg_polyline_dist(p1, p2, line * scale) for line in g[kind])
-        anchor = ((r["x1"] + r["x2"]) / 2, r["y2"])
-        out.at[i, "in_zone"] = any(point_in_poly(anchor, z * scale) for z in g["zones"])
+                out.loc[grp.index, col] = seg_polylines_dist_v(P1, P2, [l * scale for l in g[kind]])
+        if g["zones"]:
+            anchors = np.column_stack([(grp["x1"] + grp["x2"]) / 2, grp["y2"]])
+            out.loc[grp.index, "in_zone"] = [any(point_in_poly(a, z * scale) for z in g["zones"])
+                                             for a in anchors]
     width = (out["x2"] - out["x1"]).clip(lower=1)
     out["rw_dist_cw"] = out["rw_dist_px"] / width
     out["plain_dist_cw"] = out["plain_dist_px"] / width
@@ -262,10 +310,10 @@ def threshold_from_labels(dist_cw, is_parked, min_precision=0.8):
 # ---------- run ----------
 
 def run(det_dir, geo_dir, out_dir, threshold=None, min_streak=2, iou_min=0.5, max_gap_min=20,
-        min_width_px=25, min_conf=0.35):
+        min_width_px=25, min_conf=0.35, any_kerb=False):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    geo = load_geometry(geo_dir)
+    geo = load_geometry(geo_dir, any_kerb)
     raw = load_detections(det_dir)
     boxes = dedupe(raw)
     n_dupes = int(raw["class"].notna().sum() - boxes["class"].notna().sum())
@@ -305,7 +353,7 @@ def run(det_dir, geo_dir, out_dir, threshold=None, min_streak=2, iou_min=0.5, ma
     by_cam.to_csv(out_dir / "by_camera.csv", encoding="utf-8-sig")
     by_hour.to_csv(out_dir / "by_hour.csv", encoding="utf-8-sig")
     meta = {"threshold_car_widths": threshold, "threshold_m_approx": threshold * CAR_WIDTH_M,
-            "method": method, "min_streak": min_streak, "iou_min": iou_min, "max_gap_min": max_gap_min,
+            "method": method, "target": "any kerb / road edge" if any_kerb else "red-white kerb", "min_streak": min_streak, "iou_min": iou_min, "max_gap_min": max_gap_min,
             "min_width_px": min_width_px, "min_conf": min_conf,
             "frames": int(boxes["frame"].nunique()), "vehicles": int(len(veh)),
             "duplicate_boxes_dropped": n_dupes, "reliable_boxes": int(boxes["reliable"].sum()),
@@ -327,7 +375,9 @@ if __name__ == "__main__":
     ap.add_argument("--max-gap-min", type=float, default=20)
     ap.add_argument("--min-width-px", type=int, default=25)
     ap.add_argument("--min-conf", type=float, default=0.35)
+    ap.add_argument("--any-kerb", action="store_true",
+                    help="treat every kerb / road-boundary line as the target (no red-white marked yet)")
     a = ap.parse_args()
     *_, meta = run(a.detections, a.geometry, a.out, a.threshold, a.min_streak, a.iou, a.max_gap_min,
-                   a.min_width_px, a.min_conf)
+                   a.min_width_px, a.min_conf, a.any_kerb)
     print(json.dumps(meta, indent=2))
